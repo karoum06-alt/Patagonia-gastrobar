@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patagonia Gastrobar Centro</title>
+<meta name="description" content="Patagonia Gastrobar Centro · Restaurante argentino y parrilla en Hondarribia Kalea 23, Donostia / San Sebastián. Bar en planta calle, restaurante en la planta de abajo y terraza.">
+<meta name="theme-color" content="#141512">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@900&text=PATAGONIAGastrob&display=block" media="print" onload="this.media='all'">
+<link rel="preload" as="image" href="img/hero.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Patagonia Gastrobar Centro","servesCuisine":"Argentina","telephone":"+34 943 430 722","email":"patagoniacofbak@gmail.com","url":"https://www.patagoniagastrobar.com/","address":{"@type":"PostalAddress","streetAddress":"Hondarribia Kalea, 23","postalCode":"20005","addressLocality":"Donostia / San Sebastián","addressRegion":"Gipuzkoa","addressCountry":"ES"},"sameAs":["https://www.instagram.com/patagoniagastrobarcentro/"]}</script>
+<style>
+/* VOICE: a travel documentary that ends at your table — slow, golden, confident
+   IDEA: a descent. You fly through the word PATAGONIA into the Andes, the camera tilts down from peaks to lake to grass, then you go down to street level (Planta 0, the bar) and down the stairs (Planta −1, the restaurant)
+   PICTURE: the real Patagonian photo split in two depth layers with live fog; an altimeter that counts the descent; a cut-away of the building
+   COLOUR and TYPE: charcoal #141512, forest #28382D, sandstone #C3A47C, copper #A36A46, cream #F1EBDD; Fraunces + Jost
+   LAYOUT: pinned cinematic chapters, each floor its own pinned horizontal gallery, carta as a field journal, the reservation as an expedition pass */
+:root{color-scheme:dark;--bg:#141512;--bg2:#1c1e19;--forest:#28382D;--olive:#74765C;--sand:#C3A47C;--copper:#A36A46;--cream:#F1EBDD;--soft:#E8E6DE;--mute:#b9b4a6;--ink:#1d1f1a;--line:rgba(241,235,221,.13);--ease:cubic-bezier(.2,.7,.1,1)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+*{-webkit-tap-highlight-color:transparent}
+.menu-band,.res,.reviews,#visitanos,footer{content-visibility:auto;contain-intrinsic-size:auto 900px}
+body{margin:0;background:var(--bg);color:var(--soft);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.04;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5.2vw,64px)}
+h3{font-size:clamp(26px,3vw,38px)}
+p{margin:0 0 1em;max-width:60ch}
+::selection{background:var(--sand);color:var(--bg)}
+:focus-visible{outline:2px solid var(--sand);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(72px,10vw,150px) max(5vw,18px);position:relative}
+.kick{font-size:14px;color:var(--sand);margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.kick::before{content:"";width:30px;height:1px;background:currentColor}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:600 15px Jost,sans-serif;text-decoration:none;border:1px solid currentColor;background:none;color:inherit;cursor:pointer;overflow:hidden;isolation:isolate;transition:color .35s,border-color .35s,transform .2s}
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--cream);transform:translateY(101%);border-radius:inherit;transition:transform .45s var(--ease)}
+.btn:hover::after{transform:none}.btn:hover{color:var(--bg);border-color:var(--cream)}
+.btn.fill{background:var(--sand);border-color:var(--sand);color:var(--bg)}
+.btn:active{transform:scale(.96)}
+.grain{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto;z-index:60;display:flex;align-items:center;gap:22px;padding:14px max(4vw,16px);transition:background .4s,transform .45s var(--ease)}
+.nav.solid{background:rgba(20,21,18,.94);border-bottom:1px solid var(--line)}
+.nav.hide{transform:translateY(-100%)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px Fraunces,serif;letter-spacing:.08em}
+.logo small{display:block;font:500 10.5px Jost,sans-serif;letter-spacing:.24em;color:var(--sand)}
+.links{display:flex;gap:24px;margin-inline-start:auto}
+.links a{text-decoration:none;font-size:15px;background:linear-gradient(var(--sand),var(--sand)) 0 100%/0 1px no-repeat;transition:background-size .35s var(--ease)}
+.links a:hover{background-size:100% 1px}
+.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;color:var(--soft);font:600 12px Jost;padding:6px 9px;border-radius:999px;cursor:pointer;min-height:32px}
+.lang button[aria-pressed=true]{background:var(--sand);color:var(--bg)}
+.nav>.btn{min-height:44px;padding:0 20px}
+
+@media(max-width:980px){
+.links{position:fixed;inset:0;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 9vw;gap:14px;background:var(--bg);margin:0;clip-path:circle(0 at calc(100% - 40px) 36px);visibility:hidden;transition:clip-path .7s var(--ease),visibility 0s .7s}
+.links.open{clip-path:circle(150% at calc(100% - 40px) 36px);visibility:visible;transition:clip-path .7s var(--ease)}
+.links a{font:600 clamp(34px,9vw,52px) Fraunces,serif}.nav>.btn{display:none}.lang{position:relative;z-index:2}}
+
+/* INTRO */
+.intro{height:300vh;position:relative}
+.stk{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.cam{position:absolute;inset:-3%;will-change:transform;overflow:hidden}
+.cam img{position:absolute;left:0;top:0;max-width:none;width:100%;height:auto;will-change:transform;backface-visibility:hidden}
+#fog{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,21,18,.55) 0,rgba(20,21,18,0) 24%,rgba(20,21,18,.05) 42%,rgba(20,21,18,.82) 100%),radial-gradient(70% 60% at 15% 85%,rgba(12,12,10,.55),transparent 70%);pointer-events:none}
+svg.mask{position:absolute;inset:0;width:100%;height:100%}
+.hint{position:absolute;left:0;right:0;bottom:max(34px,6vh);text-align:center;font-size:12px;letter-spacing:.3em;color:var(--sand);display:grid;justify-items:center;gap:12px}
+.hint i{width:1px;height:46px;background:linear-gradient(var(--sand),transparent);animation:cue 2s var(--ease) infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.toploc{position:absolute;left:0;right:0;top:max(96px,14vh);text-align:center;font-size:12px;letter-spacing:.34em;color:var(--mute)}
+.chap{position:absolute;left:max(5vw,18px);right:max(5vw,18px);bottom:max(70px,12vh);max-width:1240px;margin:0 auto;opacity:0;will-change:transform,opacity}
+.chap h1{font-size:clamp(42px,7.6vw,112px);color:var(--cream);text-shadow:0 4px 30px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.4)}
+.chap h1 span{display:block}
+.chap h1 em{font-style:italic;font-weight:400;color:var(--sand)}
+.chap p{font-size:clamp(17px,1.6vw,21px);color:var(--soft);margin-top:18px;text-shadow:0 2px 20px rgba(0,0,0,.6)}
+.chap .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;pointer-events:auto}
+.credit{position:absolute;right:14px;bottom:10px;font-size:11px;color:rgba(241,235,221,.5)}
+
+/* STORY */
+.story{background:var(--cream);color:var(--ink)}
+.story .kick{color:var(--copper)}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,96px);align-items:center}
+.big-q{font:400 clamp(24px,2.6vw,34px)/1.3 Fraunces,serif;color:#2b2d26;margin:26px 0}
+.big-q em{color:var(--copper)}
+.route svg{width:100%;height:auto;overflow:visible}
+@media(max-width:860px){.sgrid{grid-template-columns:1fr}}
+/* FIRE */
+.fire{position:relative;background:radial-gradient(110% 70% at 50% 100%,#43231a 0,#1b1410 48%,#100f0d 100%);overflow:hidden}
+.fire canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.marq{white-space:nowrap;font:800 clamp(80px,14vw,220px)/1 Fraunces,serif;color:transparent;-webkit-text-stroke:1px rgba(195,164,124,.45);will-change:transform;margin:0 0 30px;user-select:none}
+.marq span{color:var(--copper);-webkit-text-stroke:0}
+.logo{flex:none}.logo svg.lg{height:58px;width:auto;aspect-ratio:250/140;display:block;overflow:visible;shape-rendering:geometricPrecision;text-rendering:geometricPrecision}
+@media(max-width:760px){.logo svg.lg{height:46px}}
+
+/* QUICK */
+.quick{background:var(--forest);padding:26px max(5vw,18px)}
+.qgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:18px 32px;align-items:center}
+.qgrid>div{display:grid;gap:2px}.ql{font-size:12px;letter-spacing:.16em;color:var(--sand)}
+.qgrid a{text-decoration:none;color:var(--cream);font-weight:500}
+.qbtn{display:flex!important;gap:10px;flex-wrap:wrap}
+@media(max-width:980px){.qgrid{grid-template-columns:1fr 1fr}.qbtn{grid-column:1/-1}}
+@media(max-width:520px){.qgrid{grid-template-columns:1fr}}
+/* COLLAGE */
+.collage{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,70px));gap:14px}
+.collage figure{margin:0;overflow:hidden;border-radius:3px;cursor:zoom-in;position:relative;box-shadow:0 30px 50px -30px rgba(0,0,0,.5)}
+.collage img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.collage figure:hover img{transform:scale(1.05)}
+.c1{grid-column:1/5;grid-row:1/7}.c2{grid-column:4/7;grid-row:2/5;border:6px solid var(--cream)}.c3{grid-column:3/7;grid-row:5/7;border:6px solid var(--cream)}
+.collage figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 8px;font-size:13px;color:var(--cream);background:linear-gradient(transparent,rgba(0,0,0,.7))}
+@media(max-width:860px){.collage{grid-template-rows:repeat(6,minmax(0,52px))}}
+/* SPACES */
+.spaces{background:linear-gradient(180deg,#141512,#17140f)}
+.shead{margin-bottom:clamp(36px,5vw,64px)}
+.floor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.floor.rev{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.floor.rev .fmain{order:2}
+.floor.small{margin-top:clamp(48px,6vw,90px);grid-template-columns:minmax(0,.9fr) minmax(0,1fr)}
+.fmain{margin:0;cursor:zoom-in}
+.fmain img{transition:transform 1.4s var(--ease)}
+.fmain:hover img{transform:scale(1.03)}
+.fn{position:absolute;left:18px;bottom:-.14em;font:800 clamp(90px,12vw,170px)/1 Fraunces,serif;color:transparent;-webkit-text-stroke:1.5px rgba(241,235,221,.85);pointer-events:none}
+.ftext h3{color:var(--cream);font-size:clamp(30px,3.6vw,48px)}
+.ftext p{color:var(--mute);margin-top:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:4px 0 20px}
+.tags li{font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:#d8d3c6}
+.thumbs{display:flex;gap:10px;margin-bottom:20px}
+.thumbs button{width:88px;height:88px;padding:0;border:0;border-radius:3px;overflow:hidden;cursor:zoom-in;position:relative;background:var(--bg2)}
+.thumbs img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.thumbs button:hover img{transform:scale(1.1)}
+.thumbs .more span{position:absolute;inset:0;display:grid;place-items:center;background:rgba(20,21,18,.6);font:600 17px Jost;color:var(--cream)}
+.fbtns{display:flex;gap:10px;flex-wrap:wrap}
+.stair{display:flex;align-items:center;gap:16px;margin:clamp(40px,5vw,70px) 0;color:var(--sand);font-size:14px;letter-spacing:.14em}
+.stair svg{width:120px;flex:none}
+@media(max-width:860px){.floor,.floor.rev,.floor.small{grid-template-columns:1fr}.floor.rev .fmain{order:0}.thumbs button{width:72px;height:72px}}
+/* PLATES */
+.plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.plate{margin:0;cursor:zoom-in}
+.plate .im{aspect-ratio:4/5;overflow:hidden;border-radius:3px;background:#000}
+.plate img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.plate:hover img{transform:scale(1.05)}
+.plate figcaption{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding-top:12px;font:600 18px/1.25 Fraunces,serif;color:var(--cream)}
+.plate figcaption span{font:600 16px Jost;color:var(--sand);white-space:nowrap}
+@media(max-width:760px){.plates{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.plate figcaption{font-size:15px;flex-direction:column;gap:2px}}
+
+/* LA MESA — dishes as round plates on a table */
+.mesa{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center;margin-top:46px}
+.orbit{position:relative;width:min(100%,600px);aspect-ratio:1;margin:0 auto}
+.table-ring{position:absolute;inset:9%;border-radius:50%;border:1px dashed rgba(195,164,124,.35);animation:spin 80s linear infinite}
+.table-ring::after{content:"";position:absolute;inset:-6%;border-radius:50%;border:1px solid rgba(195,164,124,.12)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.plate-main{position:absolute;inset:22%;border-radius:50%;padding:0;border:0;background:#0d0c0a;cursor:zoom-in;overflow:hidden;box-shadow:0 0 0 6px rgba(241,235,221,.08),0 0 0 1px rgba(195,164,124,.5),0 40px 80px -20px rgba(0,0,0,.8)}
+.plate-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;opacity:0;transform:scale(.88) rotate(-14deg);transition:opacity .9s var(--ease),transform 1.1s var(--ease)}
+.plate-main img.on{opacity:1;transform:none}
+.table-ring2{position:absolute;inset:17%;border-radius:50%;border:1px dotted rgba(241,235,221,.22);animation:spin 55s linear infinite reverse}
+.table-ring2::before{content:"";position:absolute;top:-4px;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:var(--sand);box-shadow:0 0 10px var(--sand)}
+.table-ring::before{content:"";position:absolute;bottom:-3px;left:50%;width:5px;height:5px;border-radius:50%;background:var(--cream);opacity:.7}
+.plate-main{animation:spin 120s linear infinite;z-index:15}
+.sat{position:absolute;left:50%;top:50%;width:19%;aspect-ratio:1;margin:-9.5% 0 0 -9.5%;will-change:translate,scale;border-radius:50%;padding:0;border:2px solid transparent;background:#0d0c0a;cursor:pointer;overflow:hidden;transition:transform .5s var(--ease),border-color .4s;opacity:.72}
+.sat img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.sat:hover{opacity:1;transform:scale(1.08)}
+.sat.on{border-color:var(--sand);opacity:1;transform:scale(1.12);box-shadow:0 0 0 5px rgba(195,164,124,.18)}
+.dinfo{display:grid;justify-items:start;gap:10px}
+.dno{font-size:13px;letter-spacing:.22em;color:var(--sand)}
+.dinfo h3{color:var(--cream);font-size:clamp(28px,3.4vw,44px);min-height:2.1em;display:flex;align-items:flex-end}
+.dwhere{font-size:14px;color:var(--mute)}
+.dinfo .price{font:600 20px Jost;color:var(--bg);background:var(--sand);padding:6px 16px;border-radius:999px}
+.dinfo .price:empty{display:none}
+.dbar{width:min(100%,320px);height:2px;background:var(--line);margin-top:8px;overflow:hidden}
+.dbar i{display:block;height:100%;width:100%;background:var(--sand);transform-origin:left;transform:scaleX(0)}
+.dbar i.run{animation:fillbar 5.5s linear forwards}
+@keyframes fillbar{to{transform:scaleX(1)}}
+.dctl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.dctl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:none;cursor:pointer;font-size:18px;transition:border-color .3s,background .3s}
+.dctl button:hover{border-color:var(--sand);background:rgba(195,164,124,.1)}
+@media(max-width:860px){.mesa{grid-template-columns:1fr}.dinfo{justify-items:center;text-align:center}.dinfo h3{justify-content:center;min-height:2.2em}.sat{width:21%;margin:-10.5% 0 0 -10.5%}}
+
+/* HEADER CONTROLS — modern */
+.nav{gap:14px}
+.links{margin-inline-end:10px}
+.icall{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--cream);border:1px solid var(--line);background:rgba(241,235,221,.04);transition:background .3s,border-color .3s,transform .2s}
+.icall svg,.navres svg{width:18px;height:18px}
+.icall:hover{background:rgba(195,164,124,.16);border-color:rgba(195,164,124,.5)}
+.icall:active{transform:scale(.94)}
+.nav .navres{gap:8px;padding:0 18px 0 16px}
+.langsel{position:relative;flex:none;z-index:3}
+.lang-btn{display:flex;align-items:center;gap:7px;height:44px;padding:0 12px 0 11px;border-radius:999px;border:1px solid var(--line);background:rgba(241,235,221,.04);color:var(--cream);font:600 13px Jost,sans-serif;letter-spacing:.1em;cursor:pointer;transition:background .3s,border-color .3s}
+.lang-btn:hover,.langsel.open .lang-btn{background:rgba(195,164,124,.14);border-color:rgba(195,164,124,.45)}
+.lang-btn svg{width:17px;height:17px;opacity:.85}
+.lang-btn .chev{width:14px;height:14px;transition:transform .35s var(--ease)}
+.langsel.open .chev{transform:rotate(180deg)}
+.lang-menu{position:absolute;right:0;top:calc(100% + 10px);min-width:196px;padding:6px;border-radius:18px;background:#1b1c18;border:1px solid rgba(241,235,221,.12);box-shadow:0 24px 60px -10px rgba(0,0,0,.65);opacity:0;visibility:hidden;transform:translateY(-8px) scale(.97);transform-origin:top right;transition:opacity .25s,transform .3s var(--ease),visibility 0s .3s}
+.langsel.open .lang-menu{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .3s var(--ease)}
+.lang-menu button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:44px;padding:0 14px;border:0;border-radius:12px;background:none;color:var(--soft);font:500 15px Jost,sans-serif;cursor:pointer;text-align:left}
+.lang-menu button span{font-size:11px;letter-spacing:.14em;color:var(--mute)}
+.lang-menu button:hover{background:rgba(241,235,221,.06)}
+.lang-menu button[aria-checked=true]{color:var(--sand);background:rgba(195,164,124,.1)}
+.lang-menu button[aria-checked=true] span{color:var(--sand)}
+.burger{display:none;place-items:center;align-content:center;gap:5px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(241,235,221,.04);cursor:pointer;position:relative;z-index:3}
+.burger i{display:block;width:16px;height:1.6px;background:var(--cream);border-radius:2px;transition:transform .35s var(--ease)}
+.burger[aria-expanded=true] i:first-child{transform:translateY(3.3px) rotate(45deg)}
+.burger[aria-expanded=true] i:last-child{transform:translateY(-3.3px) rotate(-45deg)}
+@media(max-width:980px){.burger{display:grid}.icall{margin-inline-start:auto;position:relative;z-index:3}.nav{gap:8px}.lang-btn .chev{display:none}.lang-btn{padding:0 12px}}
+@media(max-width:380px){.lang-btn svg{display:none}}
+/* APP BAR — modern */
+.appbar{background:linear-gradient(180deg,rgba(34,36,30,.97),rgba(20,21,18,.97));border:1px solid rgba(241,235,221,.1);border-radius:24px;padding:6px;box-shadow:0 18px 40px -8px rgba(0,0,0,.6),inset 0 1px 0 rgba(241,235,221,.06)}
+.appbar a{gap:4px;padding:8px 2px 7px;border-radius:18px;font:500 11px Jost,sans-serif;letter-spacing:.02em;color:#cfcabd;transition:background .25s,color .25s,transform .15s}
+.appbar a svg{width:22px;height:22px}
+.appbar a:hover{color:var(--cream);background:rgba(241,235,221,.05)}
+.appbar a.pri{background:var(--sand);color:#141512;font-weight:600;box-shadow:0 6px 18px -6px rgba(195,164,124,.6)}
+/* DOCK (mobile) — two floating actions and a living mountain window */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;align-items:flex-end;justify-content:flex-end;padding:0 16px max(16px,env(safe-area-inset-bottom));pointer-events:none;transform:translateY(130%);opacity:0;transition:transform .55s var(--ease),opacity .4s}
+.dock.on{transform:none;opacity:1}
+.dock a{pointer-events:auto;-webkit-tap-highlight-color:transparent}
+.dk-call{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:var(--cream);background:rgba(24,25,21,.9);border:1px solid rgba(241,235,221,.14);box-shadow:0 10px 30px -8px rgba(0,0,0,.55);transition:transform .2s}
+.dk-call svg{width:21px;height:21px}
+.dk-call:active{transform:scale(.94)}
+@media(max-width:900px){.dock{display:flex}}
+/* STORY ALBUM — family photos play behind the words */
+.story{background:#12110e;color:var(--soft);overflow:hidden;isolation:isolate}
+.story .kick{color:var(--sand)}
+.story h2{color:var(--cream)}
+.story .big-q{color:#ece5d6}
+.story .s2{color:var(--mute)}
+.album{position:absolute;inset:0;z-index:-2}
+.album img{position:absolute;inset:-6%;width:112%;height:112%;max-width:none;object-fit:cover;opacity:0;filter:sepia(.55) saturate(.8) brightness(.55) contrast(1.05);transform:scale(1.12) translate3d(-2%,0,0);transition:opacity 2.2s ease,transform 9s linear;will-change:opacity,transform}
+.album img.on{opacity:.75;transform:scale(1) translate3d(2%,0,0)}
+.album-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(18,17,14,.93) 0,rgba(18,17,14,.66) 45%,rgba(18,17,14,.28) 100%),linear-gradient(0deg,#12110e 0,transparent 18%,transparent 82%,#12110e 100%)}
+.polaroid{margin:0;justify-self:center;width:min(100%,440px);background:#f4efe3;padding:14px 14px 0;border-radius:3px;box-shadow:0 40px 80px -24px rgba(0,0,0,.85);cursor:zoom-in;rotate:-2.2deg}
+.pframe{position:relative;aspect-ratio:1;background:#1a1814;overflow:hidden}
+.pframe img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1.4s ease}
+.pframe img.on{opacity:1}
+.polaroid figcaption{display:flex;justify-content:space-between;gap:10px;padding:12px 4px 14px;font:italic 400 17px Fraunces,serif;color:#3b3a32}
+.polaroid figcaption span:last-child{font:600 12px Jost,sans-serif;letter-spacing:.18em;color:var(--copper);align-self:center;white-space:nowrap}
+@media(max-width:860px){.polaroid{width:min(86%,380px);margin-top:10px}.album-shade{background:linear-gradient(180deg,rgba(18,17,14,.9),rgba(18,17,14,.7) 50%,rgba(18,17,14,.92))}}
+/* SQUARE FRAMES — the whole photo, never cropped */
+.frame{position:relative;aspect-ratio:1;overflow:hidden;border-radius:3px;background:#0d0c0a;isolation:isolate}
+.frame::before{content:"";position:absolute;inset:-12%;z-index:-1;background:var(--bg) center/cover;filter:blur(26px) brightness(.5) saturate(1.1)}
+.frame img{width:100%;height:100%;object-fit:contain}
+/* FLOOR MOSAICS — every photo of the floor, put together and blended into the page */
+.fl{margin-top:clamp(30px,4vw,56px)}
+.fl+.fl{margin-top:clamp(70px,9vw,130px)}
+.fl-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:end;max-width:900px}
+.fl-num{font:800 clamp(96px,13vw,190px)/.78 Fraunces,serif;color:transparent;-webkit-text-stroke:1.3px var(--sand);letter-spacing:-.05em}
+.fl-head h3{color:var(--cream);font-size:clamp(30px,3.6vw,50px)}
+.fl-head p{color:var(--mute);margin:12px 0 18px}
+.bento{position:relative;display:grid;gap:10px;margin-top:clamp(26px,3vw,40px);grid-auto-rows:clamp(110px,13vw,200px)}
+.bento::after{content:"";position:absolute;inset:-2px;pointer-events:none;background:linear-gradient(90deg,#15140f 0,transparent 7%,transparent 93%,#15140f 100%),linear-gradient(180deg,#15140f 0,transparent 7%,transparent 86%,#15140f 100%)}
+.b7{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"a a b c" "a a d c" "e f f g"}
+.b6{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"a a b c" "a a d c" "e e f f"}
+.b3{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"a a b" "a a c"}
+.tile{margin:0;position:relative;overflow:hidden;border-radius:14px;cursor:zoom-in;background:#0d0c0a;opacity:0;scale:.96;transition:opacity 1s var(--ease),scale 1.2s var(--ease)}
+.bento.in .tile{opacity:1;scale:1}
+.tile img{width:100%;height:118%;margin-top:-9%;object-fit:cover;filter:saturate(.92) brightness(.9);transition:filter .6s,transform 1.2s var(--ease);will-change:transform}
+.tile:hover img{filter:none}
+.tile figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:var(--cream);background:rgba(15,15,12,.55);padding:5px 10px;border-radius:999px;opacity:0;transform:translateY(6px);transition:.4s var(--ease)}
+.tile:hover figcaption{opacity:1;transform:none}
+@media(max-width:700px){.fl-head{grid-template-columns:1fr;gap:6px}.fl-num{font-size:84px}.bento{gap:8px;grid-auto-rows:118px}
+.b7{grid-template-columns:1fr 1fr;grid-template-areas:"a a" "a a" "b c" "d c" "e f" "g g"}
+.b6{grid-template-columns:1fr 1fr;grid-template-areas:"a a" "a a" "b c" "d c" "e f"}
+.b3{grid-template-columns:1fr 1fr;grid-template-areas:"a a" "a a" "b c"}
+.tile{border-radius:12px}}
+.menu-band{background:var(--cream);color:var(--ink)}
+.menu-band .kick{color:var(--copper)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 0}
+.tabs button{min-height:50px;padding:0 24px;border-radius:999px;border:1px solid #c9bfa9;background:none;font:600 15px Jost;color:var(--ink);cursor:pointer;transition:background .3s,color .3s}
+.tabs button[aria-selected=true]{background:var(--forest);border-color:var(--forest);color:var(--cream)}
+.mgrid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px;margin-top:26px}
+.chips{position:sticky;top:90px;align-self:start;display:flex;flex-direction:column;gap:4px}
+.chips a{text-decoration:none;color:#5d5e51;font-size:15px;padding:8px 14px;border-left:2px solid #ddd3bf;transition:color .3s,border-color .3s}
+.chips a.on{color:var(--copper);border-color:var(--copper);font-weight:600}
+@media(max-width:900px){.mgrid{grid-template-columns:1fr;gap:0}.chips{top:68px;z-index:10;flex-direction:row;overflow-x:auto;scrollbar-width:none;padding:10px 0;background:var(--cream);border-bottom:1px solid #ddd3bf;margin:0 calc(-1*max(5vw,18px));padding-inline:max(5vw,18px)}.chips::-webkit-scrollbar{display:none}.chips a{flex:none;border:0;border-radius:999px;background:#e9e1cf;padding:8px 14px}.chips a.on{background:var(--copper);color:#fff}}
+.mcat{padding-top:10px;margin-bottom:46px;scroll-margin-top:110px}
+@media(max-width:900px){.mcat{scroll-margin-top:136px;padding-top:36px;margin:0}}
+.mcat h3{display:flex;align-items:baseline;gap:14px;color:var(--forest);margin-bottom:6px;flex-wrap:wrap}
+.mcat h3 small{font:500 13px Jost;color:var(--copper)}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 52px}
+@media(max-width:1100px){.items{grid-template-columns:1fr}}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;padding:16px 0;border-bottom:1px dashed #cdbfa3}
+.it.ph{grid-template-columns:78px minmax(0,1fr) auto}
+.it img{width:78px;height:78px;object-fit:cover;border-radius:3px;grid-row:span 2;cursor:zoom-in}
+.it h4{margin:0;font:600 18px/1.3 Fraunces,serif;color:#23251f}
+.it p{margin:2px 0 0;font-size:15px;color:#5b5c50;grid-column:1/2}
+.it.ph p{grid-column:2/3}
+.it .pr{font:600 17px Jost;color:var(--forest);white-space:nowrap;text-align:right}
+.it .do{color:var(--copper);font-size:13px}
+.flag{font-size:14px;padding:14px 18px;border-left:3px solid var(--copper);background:#e9e1cf;max-width:none}
+
+/* RESERVE */
+.res{background:var(--forest);overflow:hidden}
+.res .bgph{position:absolute;inset:0;background:url(img/hero-sm.webp) 50% 20%/cover;filter:blur(18px) saturate(.8);opacity:.35;transform:scale(1.15)}
+.res::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,21,18,.2),var(--forest) 70%);pointer-events:none}
+.res .wrap{position:relative;z-index:1}
+.resg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:940px){.resg{grid-template-columns:1fr}}
+.trail{display:flex;gap:6px;margin:24px 0 20px;align-items:center;font-size:13px;color:var(--mute);flex-wrap:wrap}
+.trail i{font-style:normal;padding:6px 12px;border-radius:999px;border:1px solid var(--line);transition:all .4s}
+.trail i.on{border-color:var(--sand);color:var(--bg);background:var(--sand)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.f{display:grid;gap:6px;align-content:start}.f.full{grid-column:1/-1}
+label,.lbl{font-size:14px;color:#d8d3c6}
+input,select,textarea{font:16px Jost,sans-serif;color:var(--cream);background:rgba(15,16,13,.55);border:1px solid rgba(241,235,221,.2);border-radius:10px;padding:12px 14px;min-height:50px;width:100%;transition:border-color .3s,background .3s}
+input:focus,textarea:focus{border-color:var(--sand);background:rgba(15,16,13,.75);outline:none}
+textarea{min-height:92px;resize:vertical}
+.err{font-size:13px;color:#f0a98a}
+.stepper{display:flex;align-items:center;border:1px solid rgba(241,235,221,.2);border-radius:10px;overflow:hidden;width:max-content}
+.stepper button{width:50px;height:50px;border:0;background:rgba(15,16,13,.55);font-size:20px;cursor:pointer}
+.stepper output{width:58px;text-align:center;font:600 19px Jost}
+.refuges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.refuges label{display:flex;gap:12px;align-items:flex-start;padding:14px;border:1px solid rgba(241,235,221,.2);border-radius:10px;cursor:pointer;transition:border-color .3s,background .3s}
+.refuges input{width:auto;min-height:0;accent-color:var(--sand);margin-top:4px}
+.refuges label:has(input:checked){border-color:var(--sand);background:rgba(195,164,124,.14)}
+.refuges b{display:block;color:var(--cream);font-weight:600}
+.refuges span span{font-size:13px;color:var(--mute)}
+@media(max-width:560px){form,.refuges{grid-template-columns:1fr}}
+.passwrap{position:sticky;top:96px;perspective:1100px}
+.pass{position:relative;background:var(--cream);color:var(--ink);border-radius:16px;overflow:hidden;box-shadow:0 40px 80px -24px rgba(0,0,0,.7);transform-style:preserve-3d;transition:transform .25s ease-out}
+.pass .sheen{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,50%) var(--my,30%),rgba(255,255,255,.45),transparent 45%);mix-blend-mode:soft-light;z-index:3}
+.pass .top{background:var(--forest);color:var(--cream);padding:18px 22px;display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.16em}
+.pass .top b{font:700 19px Fraunces,serif;letter-spacing:.08em}
+.pass .ph{height:130px;background:url(img/hero-sm.webp) 50% 18%/cover;position:relative}
+.pass .ph svg{position:absolute;inset:0;width:100%;height:100%}
+.pass .rows{padding:18px 22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pass .rows div{font-size:12px;color:#7a7766}
+.pass .rows strong{display:block;font:600 17px Jost;color:var(--ink);overflow-wrap:anywhere}
+.pass .tear{border-top:2px dashed #c8bc9f;margin:0 16px;position:relative}
+.pass .tear::before,.pass .tear::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:var(--forest)}
+.pass .tear::before{left:-27px}.pass .tear::after{right:-27px}
+.pass .stub{padding:14px 22px 20px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#7a7766;gap:12px}
+.pass .code{font:600 15px Jost;letter-spacing:.2em;color:var(--copper)}
+.stamp{position:absolute;right:18px;top:150px;z-index:4;border:3px solid var(--copper);color:var(--copper);font:700 18px Jost;letter-spacing:.2em;padding:8px 14px;border-radius:8px;transform:rotate(-12deg) scale(2.4);opacity:0;transition:transform .5s cubic-bezier(.3,1.6,.5,1),opacity .3s}
+.pass.issued .stamp{opacity:.9;transform:rotate(-12deg) scale(1)}
+.done{display:none;grid-column:1/-1;background:rgba(15,16,13,.6);border:1px solid var(--sand);border-radius:12px;padding:22px}
+.done.show{display:block}
+.done h4{margin:0 0 6px;font:600 23px Fraunces,serif;color:var(--cream)}
+.done .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.done pre{white-space:pre-wrap;font:14px/1.5 Jost;background:rgba(0,0,0,.25);padding:12px;border-radius:8px;color:#ddd6c6;margin:12px 0 0}
+.note{font-size:14px;color:var(--mute)}
+
+/* VISIT / FOOTER */
+.reviews{background:var(--cream);color:var(--ink);text-align:center}
+.reviews .kick{justify-content:center;color:var(--copper)}
+.reviews p{margin:16px auto 22px;color:#55564a}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:center}
+
+
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 22px;margin:26px 0}
+dt{color:var(--sand);font-size:14px}dd{margin:0}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+footer{position:relative;background:#0f100d;color:var(--mute);font-size:15px;overflow:hidden}
+.land{height:min(52vh,460px);position:relative}
+.land img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.land::after{content:"";position:absolute;inset:0;background:linear-gradient(#0f100d 0,rgba(15,16,13,.1) 40%,rgba(15,16,13,.3) 70%,#0f100d)}
+.land h2{position:absolute;inset:auto 0 18%;z-index:1;text-align:center;color:var(--cream);font-size:clamp(30px,5vw,60px);padding:0 18px}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px;max-width:1240px;margin:0 auto;padding:30px max(5vw,18px) 0}
+footer h4{margin:0 0 10px;color:var(--sand);font:600 14px Jost}
+footer a{display:block;text-decoration:none;padding:4px 0}
+footer a:hover{color:var(--cream)}
+.legal{max-width:1240px;margin:36px auto 0;padding:18px max(5vw,18px) 100px;border-top:1px solid var(--line);font-size:13px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(min-width:901px){.legal{padding-bottom:28px}}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr}}
+
+/* APP BAR (mobile) */
+.appbar{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:55;display:none;grid-template-columns:repeat(4,1fr);gap:4px;padding:6px;border-radius:20px;background:rgba(20,21,18,.96);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.4);transform:translateY(140%);transition:transform .5s var(--ease)}
+.appbar.on{transform:none}
+.appbar a{display:grid;justify-items:center;gap:2px;padding:7px 2px;border-radius:14px;text-decoration:none;font-size:11.5px;color:var(--soft)}
+
+.appbar a.pri{background:var(--sand);color:var(--bg);font-weight:600}
+.appbar a:active{transform:scale(.94)}
+@media(max-width:900px){.appbar{display:grid}}
+
+/* LIGHTBOX + CURSOR */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,10,8,.96);display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:14px;opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s}
+.lb.open{opacity:1;visibility:visible;transition:opacity .4s}
+.lb .bar{display:flex;justify-content:space-between;align-items:center;color:var(--sand);font-size:14px;gap:12px}
+.lb .bar button,.lb .nb{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:rgba(20,21,18,.6);font-size:20px;cursor:pointer}
+.lb .stage{display:grid;place-items:center;position:relative;min-height:0}
+.lb img{max-height:100%;max-width:100%;object-fit:contain;border-radius:3px;transition:opacity .25s}
+.lb .nb{position:absolute;top:50%;transform:translateY(-50%)}.lb .prev{left:4px}.lb .next{right:4px}
+.lb .cap{text-align:center;color:#d8d3c6;padding:12px;font-size:15px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:.01s!important}.reveal{opacity:1;transform:none}.intro{height:auto}.intro .stk{position:relative}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="logo" viewBox="0 0 250 140"><path d="M57.9 26.5 L76.4 16.0 L85.5 20.5 L101.7 12.0 L112.8 17.5 L135.5 6.5 L161.5 21.0 L181.5 14.0 L207.5 28.5" fill="none" stroke="#4a9e46" stroke-width="4.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="square"/><text x="18" y="69" textLength="214" lengthAdjust="spacingAndGlyphs" font-family="Cinzel,'Times New Roman',serif" font-weight="900" font-size="45" fill="#F1EBDD">PATAGONIA</text><rect x="3" y="86" width="244" height="4" fill="#4a9e46"/><text x="50.5" y="133" textLength="152" lengthAdjust="spacingAndGlyphs" font-family="Cinzel,'Times New Roman',serif" font-weight="900" font-size="34" fill="#4a9e46">Gastrobar</text></symbol></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-peak" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/><path d="m4.1 15 3.9-4 2 2"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19z"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+</defs></svg>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Patagonia Gastrobar — inicio"><svg class="lg" viewBox="0 0 250 140" role="img" aria-label="Patagonia Gastrobar"><use href="#logo"/></svg></a>
+  <nav class="links" id="links" aria-label="Principal">
+    <a href="#historia" data-i="n_story">Nuestra historia</a>
+    <a href="#espacios" data-i="n_spaces">Los espacios</a>
+    <a href="#fuego" data-i="n_fire">Experiencia</a>
+    <a href="#carta" data-i="n_menu">Carta</a>
+    <a href="#visitanos" data-i="n_visit">Ubicación</a>
+    <a href="#reservar" data-i="n_res">Reservar</a>
+  </nav>
+  <a class="icall" href="tel:+34943430722" aria-label="Llamar +34 943 430 722"><svg><use href="#i-phone"/></svg></a>
+  <a class="btn fill navres" href="#reservar"><svg><use href="#i-cal"/></svg><span data-i="cta_res">Reservar mesa</span></a>
+  <div class="langsel" id="langsel">
+    <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Idioma"><svg><use href="#i-globe"/></svg><span id="langCode">ES</span><svg class="chev"><use href="#i-chev"/></svg></button>
+    <div class="lang-menu" id="langMenu" role="menu">
+      <button role="menuitemradio" data-l="es" aria-checked="true">Español<span>ES</span></button>
+      <button role="menuitemradio" data-l="eu" aria-checked="false">Euskara<span>EU</span></button>
+      <button role="menuitemradio" data-l="en" aria-checked="false">English<span>EN</span></button>
+      <button role="menuitemradio" data-l="fr" aria-checked="false">Français<span>FR</span></button>
+    </div>
+  </div>
+  <button class="burger" id="burger" aria-label="Menú" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+
+<main id="top">
+<!-- INTRO -->
+<section class="intro" id="intro" aria-label="Patagonia">
+  <div class="stk">
+    <div class="cam" id="cam">
+      <img id="bgImg" src="img/hero.webp" alt="Montañas de Patagonia sobre un lago turquesa al amanecer" fetchpriority="high">
+      <canvas id="fog" aria-hidden="true"></canvas>
+      <img id="fgImg" src="img/hero-fg.webp" alt="" aria-hidden="true">
+    </div>
+    <div class="shade"></div>
+    <div class="chap" id="chap1">
+      <div class="kick" data-i="h_loc">SAN SEBASTIÁN · ESPAÑA</div>
+      <h1><span data-i="h_1">El espíritu de Patagonia.</span><span><em data-i="h_2">El alma de la gastronomía.</em></span></h1>
+      <p data-i="h_sub">Una experiencia culinaria de inspiración argentina en el corazón de San Sebastián.</p>
+      <div class="cta"><a class="btn fill" href="#carta" data-i="h_cta1">Ver la carta</a><a class="btn" href="#reservar" data-i="cta_res">Reservar mesa</a></div>
+    </div>
+    <svg class="mask" id="maskSvg" aria-hidden="true">
+      <defs><mask id="mk" maskUnits="userSpaceOnUse"><rect id="mkR" width="100%" height="100%" fill="#fff"/><g id="mg1"><text id="mt" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" fill="#000">PATAGONIA</text></g></mask></defs>
+      <rect id="ov" width="100%" height="100%" fill="#141512" mask="url(#mk)"/>
+      <g id="mg2"><text id="mto" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" fill="none" stroke="#C3A47C" stroke-width="1" opacity=".55">PATAGONIA</text></g>
+    </svg>
+    <div class="toploc" id="toploc">GASTROBAR · DONOSTIA</div>
+    <div class="hint" id="hint"><span data-i="hint">Desliza para descender</span><i></i></div>
+  </div>
+</section>
+
+<!-- ESSENTIALS -->
+<section class="quick" aria-label="Información rápida">
+  <div class="wrap qgrid">
+    <div><span class="ql" data-i="v_addr">Dirección</span><a href="https://www.google.com/maps/dir/?api=1&destination=Hondarribia+Kalea+23,+20005+Donostia" target="_blank" rel="noopener">Hondarribia Kalea, 23 · Donostia</a></div>
+    <div><span class="ql" data-i="v_tel">Teléfono</span><a href="tel:+34943430722">+34 943 430 722</a></div>
+    <div><span class="ql" data-i="v_hours">Horario</span><span data-i="q_hours">Por confirmar · llámanos</span></div>
+    <div class="qbtn"><a class="btn fill" href="#reservar" data-i="cta_res">Reservar mesa</a><a class="btn" href="#carta" data-i="h_cta1">Ver la carta</a></div>
+  </div>
+</section>
+
+<!-- STORY — the family album plays behind the words -->
+<section class="band story" id="historia">
+  <div class="album" id="album" aria-hidden="true"></div>
+  <div class="album-shade" aria-hidden="true"></div>
+  <div class="wrap sgrid">
+    <div class="reveal">
+      <div class="kick" data-i="s_kick">Nuestra historia</div>
+      <h2 data-i="s_h">De la tierra de los Andes al corazón de Donostia.</h2>
+      <p class="big-q" data-i="s_p1">Hay lugares que se quedan contigo para siempre. Los horizontes infinitos de Patagonia, el calor de un fuego abierto, el aroma de la parrilla y el placer sencillo de compartir mesa. En Patagonia Gastrobar, ese espíritu encuentra su casa en el centro de San Sebastián.</p>
+      <p class="s2" data-i="s_p2">Gisela y Mario han traído la inspiración gastronómica de Patagonia a Donostia, uniendo la tradición culinaria argentina con la cultura de la hospitalidad vasca.</p>
+      <div class="route" id="route">
+        <svg viewBox="0 0 560 170" role="img" aria-label="Patagonia, Argentina → Donostia">
+          <path d="M40 150 Q260 -40 520 46" fill="none" stroke="rgba(241,235,221,.3)" stroke-width="2" stroke-dasharray="5 7"/>
+          <path id="routeP" d="M40 150 Q260 -40 520 46" fill="none" stroke="#C3A47C" stroke-width="2.5"/>
+          <circle cx="40" cy="150" r="7" fill="#F1EBDD"/><circle cx="520" cy="46" r="7" fill="none" stroke="#C3A47C" stroke-width="2"/>
+          <text x="62" y="162" font-family="Jost" font-size="14" fill="#F1EBDD">Patagonia, Argentina</text>
+          <text x="512" y="80" text-anchor="end" font-family="Jost" font-size="14" fill="#C3A47C">Donostia</text>
+        </svg>
+      </div>
+    </div>
+    <figure class="polaroid reveal" id="polaroid">
+      <div class="pframe" id="pframe"><img id="polA" alt=""><img id="polB" alt=""></div>
+      <figcaption><span data-i="fam_cap">Recuerdos de familia</span><span id="polNo">01 / 11</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SPACES -->
+<section class="band spaces" id="espacios">
+  <div class="wrap">
+    <div class="shead reveal"><div class="kick" data-i="f_kick">Los espacios</div><h2 data-i="f_h">Dos plantas. Dos refugios.</h2></div>
+
+    <article class="fl" id="arriba">
+      <div class="fl-head reveal">
+        <span class="fl-num" aria-hidden="true">0</span>
+        <div>
+          <div class="kick" data-i="b_up">Planta calle</div>
+          <h3>Patagonia Bar</h3>
+          <p data-i="up_p">A pie de calle, entrando por Hondarribia: barra de madera, pintxos de cocina, café orgánico y bollería, mesas altas junto a los arcos de piedra.</p>
+          <div class="fbtns"><a class="btn" href="#carta" data-t="bar" data-i="see_barmenu">Carta del bar</a></div>
+        </div>
+      </div>
+      <div class="bento b7" data-bento="up" data-order="0,2,4,3,1,5,6"></div>
+    </article>
+
+    <div class="stair reveal" aria-hidden="true"><svg viewBox="0 0 120 60"><path d="M0 6 H30 V22 H60 V38 H90 V54 H120" fill="none" stroke="#C3A47C" stroke-width="2"/></svg><span data-i="stairs">Bajando la escalera…</span></div>
+
+    <article class="fl" id="abajo">
+      <div class="fl-head reveal">
+        <span class="fl-num" aria-hidden="true">−1</span>
+        <div>
+          <div class="kick" data-i="b_down">Planta −1</div>
+          <h3>Patagonia Restaurante</h3>
+          <p data-i="down_p">El comedor entre muros de piedra: el gran mural de lagos y montañas, la bodega iluminada, mesas vestidas y la parrilla argentina en la carta.</p>
+          <div class="fbtns"><a class="btn fill" href="#reservar" data-i="t_book_down">Reservar en la planta −1</a><a class="btn" href="#carta" data-t="rest" data-i="see_restmenu">Carta del restaurante</a></div>
+        </div>
+      </div>
+      <div class="bento b6" data-bento="down" data-order="0,3,5,2,1,4"></div>
+    </article>
+
+    <article class="fl" id="terraza">
+      <div class="fl-head reveal">
+        <span class="fl-num" aria-hidden="true">☼</span>
+        <div>
+          <div class="kick" data-i="b_out">Fuera</div>
+          <h3 data-i="terr_h">La terraza</h3>
+          <p data-i="terr_p">Sombrillas rojas y verdes, sillas de mimbre y la calle peatonal. La fachada de piedra con sus dos entradas: bar y restaurante.</p>
+        </div>
+      </div>
+      <div class="bento b3" data-bento="out" data-order="0,2,1"></div>
+    </article>
+  </div>
+</section>
+
+<!-- KITCHEN -->
+<section class="band fire" id="fuego">
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="marq" id="marq" aria-hidden="true">FUEGO · <span>TRADICIÓN</span> · SABOR · FUEGO · <span>TRADICIÓN</span> · SABOR ·</div>
+  <div class="wrap" style="position:relative">
+    <div class="kick" data-i="fi_kick">La cocina</div>
+    <h2 class="reveal" data-i="fi_h">Fuego. Tradición. Sabor.</h2>
+    <p class="reveal" style="margin-top:18px;color:#d8cbb6;font-size:19px" data-i="fi_p">La pasión de la parrilla argentina, donde el producto, el fuego y el placer de compartir se encuentran.</p>
+    <div class="mesa" id="mesa">
+      <div class="orbit" id="orbit" aria-label="Platos">
+        <div class="table-ring" aria-hidden="true"></div><div class="table-ring2" aria-hidden="true"></div>
+        <button class="plate-main" id="plateMain" aria-label="Ampliar foto"><img id="pmA" alt=""><img id="pmB" alt=""></button>
+      </div>
+      <div class="dinfo" aria-live="polite">
+        <span class="dno" id="dNo">01 / 07</span>
+        <h3 id="dName"></h3>
+        <span class="dwhere" id="dWhere"></span>
+        <span class="price" id="dPrice"></span>
+        <div class="dbar"><i id="dBar"></i></div>
+        <div class="dctl"><button id="dPrev" aria-label="Anterior">←</button><button id="dNext" aria-label="Siguiente">→</button><a class="btn" href="#carta" id="dMenu" data-i="see_full">Ver la carta completa</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="band menu-band" id="carta">
+  <div class="wrap">
+    <div class="kick" data-i="m_kick">La carta</div>
+    <h2 data-i="m_h">Para picar arriba, para sentarse abajo.</h2>
+    <p style="margin-top:16px;color:#55564a" data-i="m_p">Dos cartas, una por planta. Precios en euros, IVA incluido.</p>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-t="bar" data-i="t_bar">Bar · arriba</button>
+      <button role="tab" aria-selected="false" data-t="rest" data-i="t_rest">Restaurante · abajo</button>
+      <button role="tab" aria-selected="false" data-t="wine" data-i="t_wine">Vinos</button>
+    </div>
+    <div class="mgrid"><nav class="chips" id="chips" aria-label="Categorías"></nav><div id="menu"></div></div>
+  </div>
+</section>
+
+<!-- RESERVE -->
+<section class="band res" id="reservar">
+  <div class="bgph" aria-hidden="true"></div>
+  <div class="wrap resg">
+    <div>
+      <div class="kick" data-i="r_kick">Reservas</div>
+      <h2 data-i="r_h">Prepara tu expedición.</h2>
+      <p style="margin-top:18px;color:#d8d3c6" data-i="r_p">Toda travesía por Patagonia empieza con un pase. Rellena el tuyo, elige tu refugio —la barra de arriba, el comedor de abajo o la terraza— y envíanoslo.</p>
+      <div class="trail" aria-hidden="true"><i class="on" data-i="tr1">1 · Expedicionarios</i><i data-i="tr2">2 · Fecha</i><i data-i="tr3">3 · Refugio</i><i data-i="tr4">4 · Cumbre</i></div>
+      <form id="form" novalidate>
+        <div class="f"><label for="name" data-i="r_name">Nombre</label><input id="name" autocomplete="name" required><span class="err" id="e-name"></span></div>
+        <div class="f"><label for="tel" data-i="r_tel">Teléfono</label><input id="tel" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" id="e-tel"></span></div>
+        <div class="f"><label for="email" data-i="r_mail">Email</label><input id="email" type="email" autocomplete="email"><span class="err" id="e-email"></span></div>
+        <div class="f"><span class="lbl" data-i="r_guests">Expedicionarios</span><div class="stepper"><button type="button" id="minus" aria-label="−">−</button><output id="guests">2</output><button type="button" id="plus" aria-label="+">+</button></div></div>
+        <div class="f"><label for="date" data-i="r_date">Fecha</label><input id="date" type="date" required><span class="err" id="e-date"></span></div>
+        <div class="f"><label for="time" data-i="r_time">Hora</label><input id="time" type="time" required step="900"><span class="err" id="e-time"></span></div>
+        <div class="f full"><span class="lbl" data-i="r_ref">Elige tu refugio</span>
+          <div class="refuges">
+            <label><input type="radio" name="ref" value="up"><span><b data-i="ref_up">Campamento base · Arriba</b><span data-i="ref_up_s">La barra del bar, a pie de calle</span></span></label>
+            <label><input type="radio" name="ref" value="down" checked><span><b data-i="ref_down">El refugio · Abajo</b><span data-i="ref_down_s">El comedor de piedra del restaurante</span></span></label>
+            <label><input type="radio" name="ref" value="out"><span><b data-i="ref_out">Al aire libre · Terraza</b><span data-i="ref_out_s">Según tiempo y disponibilidad</span></span></label>
+            <label><input type="radio" name="ref" value="any"><span><b data-i="ref_any">Donde nos guíe el viento</b><span data-i="ref_any_s">Sin preferencia</span></span></label>
+          </div>
+        </div>
+        <div class="f full"><label for="msg" data-i="r_msg">Mensaje (opcional)</label><textarea id="msg"></textarea></div>
+        <div class="f full"><button class="btn fill" type="submit" data-i="r_submit">Emitir mi pase</button></div>
+        <div class="done" id="done" role="status" aria-live="polite">
+          <h4 data-i="d_h">Pase emitido. Falta el último tramo.</h4>
+          <p style="margin:0;color:#d8d3c6" data-i="d_p">Envíanos tu pase por email o llámanos. La reserva queda confirmada solo cuando el restaurante te responda.</p>
+          <div class="cta"><a class="btn fill" id="mailto" href="#" data-i="d_mail">Enviar por email</a><a class="btn" href="tel:+34943430722" data-i="d_call">Llamar · 943 430 722</a><button class="btn" type="button" id="copy" data-i="d_copy">Copiar texto</button></div>
+          <pre id="summary"></pre>
+        </div>
+      </form>
+      <p class="note" style="margin-top:18px" data-i="r_alt">¿Prefieres hablar? Llámanos al +34 943 430 722 o escribe a patagoniacofbak@gmail.com.</p>
+    </div>
+    <div class="passwrap">
+      <aside class="pass" id="pass" aria-label="Pase de expedición">
+        <div class="sheen"></div>
+        <div class="top"><b>PATAGONIA</b><span data-i="p_title">PASE DE EXPEDICIÓN</span></div>
+        <div class="ph"><svg viewBox="0 0 400 130" preserveAspectRatio="none" aria-hidden="true"><path id="ptrail" d="M14 120 C90 110 120 86 170 88 S270 60 330 30" fill="none" stroke="#F1EBDD" stroke-width="2.5" stroke-dasharray="5 6"/><circle id="pdot" cx="14" cy="120" r="6" fill="#A36A46" stroke="#F1EBDD" stroke-width="2"/></svg></div>
+        <div class="stamp" data-i="stamp">EMITIDO</div>
+        <div class="rows">
+          <div><span data-i="p_name">Expedicionario</span><strong id="pName">—</strong></div>
+          <div><span data-i="p_guests">Grupo</span><strong id="pGuests">2</strong></div>
+          <div><span data-i="p_date">Fecha</span><strong id="pDate">—</strong></div>
+          <div><span data-i="p_time">Hora</span><strong id="pTime">—</strong></div>
+          <div style="grid-column:1/-1"><span data-i="p_ref">Refugio</span><strong id="pRef">—</strong></div>
+        </div>
+        <div class="tear"></div>
+        <div class="stub"><span>Hondarribia Kalea, 23 · Donostia</span><span class="code" id="pCode">PTG-····</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band reviews">
+  <div class="wrap">
+    <div class="kick" data-i="rv_kick">Opiniones</div>
+    <h2 data-i="rv_h">Experiencias que merecen compartirse.</h2>
+    <p data-i="rv_p">Las opiniones reales de quienes nos visitan están en Google. Léelas allí, sin filtros.</p>
+    <a class="btn" style="color:var(--forest)" href="https://www.google.com/maps/search/?api=1&query=Patagonia+Gastrobar+Centro+Hondarribia+23+Donostia" target="_blank" rel="noopener" data-i="rv_btn">Leer nuestras reseñas en Google</a>
+  </div>
+</section>
+
+<section class="band" id="visitanos" style="background:var(--bg2)">
+  <div class="wrap visit">
+    <div class="ph frame reveal" style="--bg:url(img/ext-restaurante.webp)"><img src="img/ext-restaurante.webp" alt="Fachada del restaurante Patagonia" loading="lazy" decoding="async"></div>
+    <div class="reveal">
+      <div class="kick" data-i="v_kick">Visítanos</div>
+      <h2 data-i="v_h">Encuentra el camino a Patagonia.</h2>
+      <dl>
+        <dt data-i="v_addr">Dirección</dt><dd>Hondarribia Kalea, 23<br>20005 Donostia / San Sebastián<br>Gipuzkoa</dd>
+        <dt data-i="v_tel">Teléfono</dt><dd><a href="tel:+34943430722">+34 943 430 722</a></dd>
+        <dt>Email</dt><dd><a href="mailto:patagoniacofbak@gmail.com">patagoniacofbak@gmail.com</a></dd>
+        <dt>Instagram</dt><dd><a href="https://www.instagram.com/patagoniagastrobarcentro/" target="_blank" rel="noopener">@patagoniagastrobarcentro</a></dd>
+        <dt data-i="v_hours">Horario</dt><dd data-i="v_hours_tbd">Pendiente de confirmar. Llámanos para consultarlo.</dd>
+      </dl>
+      <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn fill" href="https://www.google.com/maps/dir/?api=1&destination=Hondarribia+Kalea+23,+20005+Donostia" target="_blank" rel="noopener" data-i="v_dir">Cómo llegar</a><a class="btn" href="#reservar" data-i="cta_res">Reservar mesa</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="land"><img src="img/hero.webp" alt="" loading="lazy" decoding="async"><h2 data-i="ft_tag">El espíritu de Patagonia. El alma de la gastronomía.</h2></div>
+  <div class="fgrid">
+    <div><div class="logo" style="margin-bottom:14px"><svg class="lg" viewBox="0 0 250 140" style="height:96px" role="img" aria-label="Patagonia Gastrobar"><use href="#logo"/></svg></div><p>Hondarribia Kalea, 23 · 20005 Donostia / San Sebastián</p></div>
+    <div><h4 data-i="ft_nav">Navegar</h4><a href="#historia" data-i="n_story">Nuestra historia</a><a href="#espacios" data-i="n_spaces">Los espacios</a><a href="#carta" data-i="n_menu">Carta</a><a href="#reservar" data-i="n_res">Reservar</a></div>
+    <div><h4 data-i="ft_con">Contacto</h4><a href="tel:+34943430722">+34 943 430 722</a><a href="mailto:patagoniacofbak@gmail.com">patagoniacofbak@gmail.com</a><a href="https://www.instagram.com/patagoniagastrobarcentro/" target="_blank" rel="noopener">Instagram</a><a href="https://www.google.com/maps/search/?api=1&query=Patagonia+Gastrobar+Centro+Hondarribia+23+Donostia" target="_blank" rel="noopener">Google Maps</a></div>
+  </div>
+  <div class="legal"><span>© Patagonia Gastrobar Centro</span><span data-i="ft_legal">Política de privacidad · Política de cookies (textos pendientes)</span></div>
+</footer>
+
+<nav class="dock" id="appbar" aria-label="Llamar">
+  <a class="dk-call" href="tel:+34943430722" aria-label="Llamar +34 943 430 722"><svg><use href="#i-phone"/></svg></a>
+</nav>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Galería">
+  <div class="bar"><span id="lbCount"></span><button id="lbClose" aria-label="Cerrar">✕</button></div>
+  <div class="stage"><img id="lbImg" alt=""><button class="nb prev" id="lbPrev" aria-label="Anterior">←</button><button class="nb next" id="lbNext" aria-label="Siguiente">→</button></div>
+  <div class="cap" id="lbCap"></div>
+</div>
+
+<script>
+{
+const C=(es,en,eu)=>({es,en,eu});
+const G={
+ up:[
+  ['bar-arches',C('Arcos de piedra y mesas altas','Stone arches and high tables','Harrizko arkuak eta mahai altuak'),1],
+  ['bar-window',C('Junto al ventanal','By the window','Leiho ondoan')],
+  ['bar-rings',C('La barra','The bar','Barra')],
+  ['bar-counter',C('Café orgánico y bollería','Organic coffee and pastries','Kafe organikoa eta gozokiak')],
+  ['bar-ongi',C('Ongi etorri, junto a la escalera','Ongi etorri, by the stairs','Ongi etorri, eskailera ondoan')],
+  ['bar-mirror',C('La barra de los espejos','The mirror counter','Ispiluen barra')],
+  ['bar-sign',C('Patagonia Gastrobar','Patagonia Gastrobar','Patagonia Gastrobar'),1]],
+ down:[
+  ['rest-mural',C('El comedor y su mural','The dining room and its mural','Jangela eta bere murala'),1],
+  ['rest-mural-table',C('Mesa bajo el mural','A table beneath the mural','Mahaia muralaren azpian')],
+  ['rest-table-wine',C('Junto a la bodega','Beside the wine wall','Upategiaren ondoan')],
+  ['rest-winerack',C('La bodega iluminada','The lit wine rack','Ardo-apal argiztatua')],
+  ['rest-fridge',C('Vinos a la vista','Wines on show','Ardoak bistan')],
+  ['rest-tree',C('Al pie de la escalera','At the foot of the stairs','Eskailera oinean')]],
+ mem:[
+  ['rest-history',C('La mesa de la memoria','The memory table','Oroimenaren mahaia'),1],
+  ['rest-history-detail',C('Recuerdos de familia y oficio','Family and kitchen keepsakes','Familia eta ofizioaren oroigarriak'),1],
+  ['rest-history-wide',C('Fotografías de otra época','Photographs from another time','Beste garai bateko argazkiak'),1]],
+ out:[
+  ['terrace',C('La terraza','The terrace','Terraza')],
+  ['ext-door',C('Entrada del bar','Bar entrance','Tabernaren sarrera')],
+  ['ext-restaurante',C('Restaurante · Open all day','Restaurante · Open all day','Restaurante · Open all day')]],
+ kit:[
+  ['f-rabo2',C('De nuestra cocina','From our kitchen','Gure sukaldetik')],
+  ['f-carne-salsa',C('De nuestra cocina','From our kitchen','Gure sukaldetik')],
+  ['f-ravioli',C('De nuestra cocina','From our kitchen','Gure sukaldetik')],
+  ['f-provolone2',C('Provolone gratinado','Baked provolone','Provolone gratinatua')],
+  ['f-tarta2',C('Tarta de queso','Cheesecake','Gazta-tarta')],
+  ['f-verduras',C('Parrillada de verduras','Grilled vegetables','Barazki erreak')]]
+};
+const DISH=[['f-langostinos','Langostinos a la parrilla','16,00€'],['f-rabo','Rabo en su salsa con mil hoja de patatas','8,00€'],['f-bacalao','Bacalao a baja temperatura con salsa al curry','23,00€'],['f-provolone','Provolone a la parrilla con pesto','13,00€'],['f-tarta','Tarta de queso con frutos rojos','8,00€'],['f-panqueque','Panqueque con dulce de leche','9,00€']];
+G.dish=DISH.map(d=>[d[0],C(d[1],d[1],d[1])]);
+
+let L='es';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),seg=(p,a,b)=>clamp((p-a)/(b-a)),ease=t=>1-Math.pow(1-t,3),easeIn=t=>t*t*t;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+G.story=[['ext-door',C('Entrada de Patagonia Gastrobar','Patagonia Gastrobar entrance','Patagonia Gastrobarren sarrera')],['rest-history-detail',C('Recuerdos de familia y oficio','Family and kitchen keepsakes','Familia eta ofizioaren oroigarriak')],['rest-history-wide',C('La mesa de la memoria','The memory table','Oroimenaren mahaia')],['rest-history',C('Fotografías de otra época','Photographs from another time','Beste garai bateko argazkiak')]];
+const tx=k=>T[L][k]??T.es[k]??'';
+/* FAMILY ALBUM — plays behind the story; the polaroid shows each photo whole */
+const FAM=["fam-chef", "fam-group1", "fam-mingo", "fam-family2", "fam-cook", "fam-crowd", "fam-mother", "fam-building", "fam-family3", "fam-kitchen", "fam-color"];
+G.fam=FAM.map(f=>[f,C('Recuerdos de familia','Family memories','Familiaren oroitzapenak')]);
+const album=$('album');album.innerHTML=FAM.map(f=>`<img src="img/${f}.webp" alt="" decoding="async" loading="lazy">`).join('');
+let fi=0,fT=null,pFlip=false;const AI=[...album.children];
+function famShow(i){fi=(i+FAM.length)%FAM.length;AI.forEach((im,k)=>im.classList.toggle('on',k===fi));const a=$('polA'),b=$('polB'),cur=pFlip?b:a,nx=pFlip?a:b;nx.onload=null;nx.src=`img/${FAM[fi]}.webp`;const go=()=>{nx.classList.add('on');cur.classList.remove('on');pFlip=!pFlip};if(nx.complete)go();else nx.onload=go;$('polNo').textContent=`${String(fi+1).padStart(2,'0')} / ${FAM.length}`}
+famShow(0);
+new IntersectionObserver(es=>{clearInterval(fT);if(es[0].isIntersecting&&!RM)fT=setInterval(()=>famShow(fi+1),4200)},{threshold:.15}).observe($('historia'));
+$('polaroid').onclick=()=>openLB('fam',fi);
+
+const raw=v=>C(v,v,v);
+const MESA=[
+ ['f2-entrecula',raw('Entrécula a la parrilla con pimiento padrón'),'24,00€','w_esp'],
+ ['f2-bacalao',raw('Bacalao a baja temperatura con salsa al curry y vegetales asados'),'23,00€','w_pes'],
+ ['f2-provolone',raw('Provolone a la parrilla con pesto'),'13,00€','w_ent'],
+ ['f2-verduras',raw('Parrillada de verduras'),'20,00€','w_esp'],
+ ['f2-carne',C('De nuestra cocina','From our kitchen','Gure sukaldetik'),'',''],
+ ['f2-empanada',C('De nuestra cocina','From our kitchen','Gure sukaldetik'),'',''],
+ ['f2-flan',raw('Flan casero con dulce de leche'),'6,50€','w_pos']];
+G.dish=MESA.map(d=>[d[0]+'-full',d[1]]);
+let mi=0,mTimer=null,mHover=false,mOn=false,mFlip=false;
+function buildMesa(){const o=$('orbit');o.querySelectorAll('.sat').forEach(x=>x.remove());const n=MESA.length;
+ MESA.forEach((d,i)=>{const b=document.createElement('button');b.className='sat';b.setAttribute('aria-label',d[1][L]);b.innerHTML=`<img src="img/${d[0]}-t.webp" alt="" loading="lazy" decoding="async">`;b.onclick=()=>{setMesa(i);restartMesa()};o.appendChild(b)});setMesa(mi,true);if(RM||!orbRun){const r=orbRun;orbRun=true;orbit(performance.now());orbRun=r}}
+/* orbit: plates circle the centre like a small solar system */
+let orbA=0,orbLast=0,orbRun=false;
+function orbit(t){if(!orbRun){orbLast=0;return}const dt=orbLast?Math.min(64,t-orbLast):16;orbLast=t;if(!mHover)orbA+=dt*0.00016;
+ const o=$('orbit'),R=o.offsetWidth*.41,S=[...o.querySelectorAll('.sat')],n=S.length;
+ S.forEach((el,i)=>{const a=-Math.PI/2+i*2*Math.PI/n+orbA,w=1+.025*Math.sin(t/700+i*1.7),x=Math.cos(a)*R*w,y=Math.sin(a)*R*.9*w,d=(Math.sin(a)+1)/2;
+  el.style.translate=`${x.toFixed(1)}px ${y.toFixed(1)}px`;el.style.scale=(.8+.26*d).toFixed(3);el.style.zIndex=10+Math.round(d*10);if(!el.classList.contains('on'))el.style.opacity=(.5+.5*d).toFixed(2)});
+ requestAnimationFrame(orbit)}
+function orbitStart(){if(RM){orbRun=true;orbit(0);orbRun=false;return}if(!orbRun){orbRun=true;requestAnimationFrame(orbit)}}
+new IntersectionObserver(es=>{if(es[0].isIntersecting)orbitStart();else orbRun=false},{threshold:.05}).observe($('orbit'));
+function setMesa(i,instant){mi=(i+MESA.length)%MESA.length;const d=MESA[mi],A=$('pmA'),B=$('pmB'),cur=mFlip?B:A,nxt=mFlip?A:B;
+ nxt.src=`img/${d[0]}.webp`;nxt.alt=d[1][L];const go=()=>{nxt.classList.add('on');cur.classList.remove('on');mFlip=!mFlip};if(instant||nxt.complete)go();else nxt.onload=go;
+ $('dNo').textContent=`${String(mi+1).padStart(2,'0')} / ${String(MESA.length).padStart(2,'0')}`;$('dName').textContent=d[1][L];$('dPrice').textContent=d[2];$('dWhere').textContent=d[3]?tx(d[3]):'';
+ document.querySelectorAll('#orbit .sat').forEach((s,k)=>{s.classList.toggle('on',k===mi);if(k===mi)s.style.opacity=1});
+ const pre=new Image();pre.src=`img/${MESA[(mi+1)%MESA.length][0]}.webp`}
+function restartMesa(){clearInterval(mTimer);const bar=$('dBar');bar.classList.remove('run');void bar.offsetWidth;if(RM||!mOn||mHover)return;bar.classList.add('run');mTimer=setInterval(()=>{setMesa(mi+1);bar.classList.remove('run');void bar.offsetWidth;bar.classList.add('run')},5500)}
+$('dPrev').onclick=()=>{setMesa(mi-1);restartMesa()};$('dNext').onclick=()=>{setMesa(mi+1);restartMesa()};
+$('plateMain').onclick=()=>openLB('dish',mi);
+$('orbit').addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){mHover=true;restartMesa()}});$('orbit').addEventListener('pointerleave',()=>{mHover=false;restartMesa()});
+new IntersectionObserver(es=>{mOn=es[0].isIntersecting;restartMesa()},{threshold:.35}).observe($('mesa'));
+let mx0=0;$('orbit').addEventListener('touchstart',e=>mx0=e.touches[0].clientX,{passive:true});$('orbit').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-mx0;if(Math.abs(d)>45){setMesa(mi+(d<0?1:-1));restartMesa()}});
+
+
+/* FLOOR MOSAICS */
+const SPD=[-26,18,-12,22,-16,14,-20];
+function renderBentos(){document.querySelectorAll('[data-bento]').forEach(b=>{const g=b.dataset.bento,ord=b.dataset.order.split(',').map(Number);
+ b.innerHTML=ord.map((n,k)=>`<figure class="tile" style="grid-area:${'abcdefg'[k]};transition-delay:${k*70}ms" data-g="${g}" data-n="${n}" data-s="${SPD[k]}"><img src="img/${G[g][n][0]}.webp" alt="${esc(G[g][n][1][L])}" loading="lazy" decoding="async"><figcaption>${esc(G[g][n][1][L])}</figcaption></figure>`).join('')})}
+const bentoObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');bentoObs.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('[data-bento]').forEach(b=>bentoObs.observe(b));
+const BEN=[...document.querySelectorAll('[data-bento]')];
+function driftBentos(){if(RM)return;for(const b of BEN){const r=b.getBoundingClientRect();if(r.top>innerHeight||r.bottom<0)continue;const q=clamp((innerHeight-r.top)/(innerHeight+r.height))*2-1;for(const t of b.children)t.firstElementChild.style.transform=`translate3d(0,${q*+t.dataset.s}px,0)`}}
+/* LIGHTBOX — each floor keeps its own photos */
+const lb=$('lb'),lbImg=$('lbImg');let lg='',li=0;
+const NAMES={fam:'s_kick',story:'s_kick',up:'f_up_t',down:'f_down_t',out:'t_lab_out',dish:'t_lab_kit',one:'n_menu'};
+function show(){const p=G[lg][li];lbImg.style.opacity=0;const n=new Image();n.onload=n.onerror=()=>{lbImg.src=n.src;lbImg.style.opacity=1};n.src=`img/${p[0]}.webp`;lbImg.alt=p[1][L];$('lbCap').textContent=p[1][L];$('lbCount').textContent=`${tx(NAMES[lg])} · ${li+1} / ${G[lg].length}`}
+const step=n=>{const m=G[lg].length;li=(li+n+m)%m;show()};
+const openLB=(g,i)=>{if(!G[g])return;lg=g;li=i;show();lb.classList.add('open');document.body.style.overflow='hidden';$('lbClose').focus()};
+const close=()=>{lb.classList.remove('open');document.body.style.overflow=''};
+document.addEventListener('click',e=>{const f=e.target.closest('[data-g][data-n]');if(f){e.preventDefault();openLB(f.dataset.g,+f.dataset.n)}const t=e.target.closest('a[data-t]');if(t){const b=document.querySelector(`.tabs button[data-t=${t.dataset.t}]`);b&&b.click()}});
+$('lbClose').onclick=close;$('lbPrev').onclick=()=>step(-1);$('lbNext').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('stage'))close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+let tX=0;lb.addEventListener('touchstart',e=>tX=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tX;if(Math.abs(d)>50)step(d<0?1:-1)});
+
+/* MENU */
+const M={
+bar:[
+ ['pintxos','Pintxos cocina',[['Brocheta de langostino','','4,50€'],['Rabo en su salsa con mil hoja de patatas','','8,00€','f-rabo'],['Taco de cerdo con puré de boniato','','8,00€'],['Chipirón al escabeche con rúcula','','8,00€'],['Ravioli frito de cordero','','8,00€'],['Provolone a la parrilla con pesto de tomate','','8,00€'],['Molleja de ternera','con puré de patata, crujiente de jamón en salsa de ajo negro','9,00€'],['Choripán argentino','criollo, lechuga, tomate y chimichurri','8,00€'],['Croquetón de jamón','','2,50€'],['Empanadas caseras argentinas','pollo / carne','4,00€'],['Cerdo','lomo, bacon, pimiento y queso','9,00€'],['Jamón ibérico y tomate natural','','13,50€'],['Ingrediente extra','','2,50€']]],
+ ['raciones-bar','Raciones',[['Patatas bravas alioli','','9,00€'],['Patatas Patagonia','','10,00€'],['Huevos rotos con jamón','','10,00€'],['Calamares','','10,00€'],['Txipis fritos','','10,00€'],['Jamón ibérico de bellota 100% al corte','','25,00€'],['Tabla de picada Argentina','Para dos personas: cazuela de aceitunas, patatas, berenjena, chips escabeche, mortadela ibérica, chorizo cular, bondiola, jamón ibérico, rulo cabra y queso curado','25,00€'],['Foie de pato','','12,00€']]],
+ ['bocatas','Bocatas',[['Vegetariana','lechuga, tomate, champiñones, pimiento y huevo','8,50€'],['Pechuga y vegetales','lechuga, tomate, champiñones, cebolla, huevo y pechuga de pollo','9,50€'],['Entrecúlla y pimiento','','12,50€'],['Bacon, queso y pimiento','','8,50€']]],
+ ['pastas','Pastas caseras',[['Ravioles de setas y trufa','salsa de tomate','17,50€'],['Ravioles de jamón y queso','salsa rosa','17,00€'],['Tagliatelles caseros','salsa boloñesa','16,00€']]],
+ ['pizzas','Pizzas caseras',[['Margarita','salsa de tomate, mozzarella, albahaca, olivas negras','12,00€'],['Fugazzeta','salsa de tomate, mozzarella, cebolla caramelizada, olivas','13,00€'],['Napolitana','salsa de tomate, mozzarella, jamón York, ajillo, olivas','15,00€'],['Pepperoni','salsa de tomate, mozzarella, pepperoni, olivas','16,00€'],['Patagonia Supreme','salsa de tomate, mozzarella, ternera, bacon, champis, huevo, barbacoa, olivas','17,00€']]]],
+rest:[
+ ['entrantes','Entrantes',[['Empanadas argentinas','carne / pollo','4,00€'],['Matrimonio','chorizo y morcilla','10,00€'],['Provolone a la parrilla con pesto','','13,00€','f2-provolone'],['Langostinos a la parrilla','','16,00€','f-langostinos'],['Molleja con salsa chimichurri','','17,00€'],['Jamón bellota','','25,00€'],['Tabla de picada Argentina','Para dos personas: cazuela de aceitunas, patatas, berenjena, chips escabeche, mortadela ibérica, chorizo cular, bondiola, jamón ibérico, rulo cabra y queso curado','—']]],
+ ['ensaladas','Ensaladas',[['Ensalada César','mezclum de hojas, parmesano, pechuga de pollo, croutons, salsa César','16,00€'],['Ensalada vasca','lechuga, tomate, zanahoria, atún, cebolla, queso y jamón York','14,00€'],['Ensalada del mar','mezclum de hojas, txakás, gambas, bacalao, txipis en escabeche','17,00€'],['Ensalada Olivia','rúcula, tomate cherry, queso de cabra, cebolla morada, olivas negras','15,00€']]],
+ ['raciones-rest','Raciones',[['Patatas fritas','','7,00€'],['Patatas rústicas','','8,00€'],['Patatas Patagonia con cheddar y bacon','','10,00€'],['Pimientos padrón','','9,00€'],['Boniato a la parrilla','','9,00€'],['Ensalada mixta con tres sabores','','9,00€']]],
+ ['infantil','Menú infantil',[['Lomo, croquetón, patatas fritas','','9,00€'],['Pechuga empanada, croquetón, patatas fritas','','9,00€']]],
+ ['pescado','Pescado',[['Pulpo a la parrilla con cremoso de patata','','25,00€'],['Bacalao a baja temperatura','con salsa al curry y vegetales asados','23,00€','f2-bacalao'],['Txipis asados con salsa módena','con ensalada','19,00€']]],
+ ['especialidades','Especialidades',[['Entrécula a la parrilla','con pimiento padrón','24,00€','f2-entrecula'],['Tira de asado','con patata frita y chimichurri','25,00€'],['Solomillo de ternera asado con champis','','29,00€'],['Parrillada argentina','Para dos personas: chorizo, morcilla, vacío, molleja, tira de asado, matambre','50,00€'],['Entrecot asado','con patatas, pimiento y huevo frito','24,50€'],['Parrillada de verduras','champis, calabacín, berenjena, pimiento rojo y verde, cebolla, boniato, tomate','20,00€','f2-verduras'],['Milanesa de ternera napolitana con patatas fritas','ternera, salsa de tomate, jamón York, mozzarella, orégano','25,00€'],['Milanesa de ternera con huevo y patatas fritas','ternera y huevo frito','23,00€']]],
+ ['postres','Postres',[['Flan casero con dulce de leche','','6,50€','f2-flan'],['Panqueque relleno de dulce de leche','con timbal de helado','9,00€','f-panqueque'],['Sambayón al Oporto','','8,50€'],['Tarta de queso con frutos rojos','','8,00€','f-tarta'],['Tiramisú cremoso','','9,00€'],['Torrija de pan brioche con helado','','7,50€'],['Copa helada Patagonia','helado de vainilla, chocolate, fresas, cookies, chips','8,50€']]]],
+wine:[
+ ['tintos','Vinos tintos',[['La Miranda Secastilla','D.O. Somontano','20€'],['Davo Moreno Selección Familia','D.O. Rioja','23€'],['Inurrieta Mimáo','D.O. Navarra','23€'],['Pascual Larrieta Vendimia Seleccionada','D.O. Rioja','23€'],['Viore','D.O. Toro','18€'],['Tarsus','D.O. Ribera de Duero','24€'],['Moscato','','22€'],['Cava Cum Laude','','25€']]],
+ ['blancos','Vinos blancos',[['Inurrieta Orchidea','D.O. Navarra','18€'],['Chardonnay Viñas del Vero','D.O. Somontano','19€'],['Viñas del Vero Gewürztraminer','D.O. Somontano','22€'],['Gargalo Godello','D.O. Monterrei','25€'],['Yursun','D.O. Rioja','18€']]],
+ ['rosado','Vino rosado',[['Coral de Inurrieta','D.O. Navarra','19€'],['Inurrieta Mediodía','D.O. Navarra','17€']]]]};
+const CAT={es:{},en:{'Pintxos cocina':'Kitchen pintxos','Raciones':'Sharing plates','Bocatas':'Sandwiches','Pastas caseras':'Homemade pasta','Pizzas caseras':'Homemade pizzas','Entrantes':'Starters','Ensaladas':'Salads','Menú infantil':"Children's menu",'Pescado':'Fish','Especialidades':'Specialities','Postres':'Desserts','Vinos tintos':'Red wines','Vinos blancos':'White wines','Vino rosado':'Rosé wine'},eu:{'Pintxos cocina':'Sukaldeko pintxoak','Raciones':'Errazioak','Bocatas':'Ogitartekoak','Pastas caseras':'Etxeko pasta','Pizzas caseras':'Etxeko pizzak','Entrantes':'Sarrerak','Ensaladas':'Entsaladak','Menú infantil':'Haurrentzako menua','Pescado':'Arraina','Especialidades':'Espezialitateak','Postres':'Postreak','Vinos tintos':'Ardo beltzak','Vinos blancos':'Ardo zuriak','Vino rosado':'Ardo gorria'}};
+
+let tab='bar',chipObs;
+function renderMenu(){const cats=M[tab],t=c=>L!=='es'&&CAT[L][c]?CAT[L][c]:c;
+ $('chips').innerHTML=cats.map((c,i)=>`<a href="#m-${c[0]}" class="${i?'':'on'}">${esc(t(c[1]))}</a>`).join('');
+ $('menu').innerHTML=cats.map(c=>`<div class="mcat" id="m-${c[0]}"><h3>${esc(c[1])}${L!=='es'&&CAT[L][c[1]]?` <small>${esc(CAT[L][c[1]])}</small>`:''}</h3><div class="items">${c[2].map(it=>`<div class="it ${it[3]?'ph':''}">${it[3]?`<img src="img/${it[3].startsWith('f2-')?it[3]+'-t':it[3]}.webp" alt="${esc(it[0])}" loading="lazy" data-zoom="${it[3]}">`:''}<h4>${esc(it[0])}</h4><span class="pr">${it[2]==='—'?`<span class="do">${esc(T[L].ask)}</span>`:esc(it[2])}</span>${it[1]?`<p>${esc(it[1])}</p>`:''}</div>`).join('')}</div></div>`).join('')+(tab==='wine'?`<p class="flag">${esc(T[L].wnote)}</p>`:'');
+ chipObs&&chipObs.disconnect();chipObs=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)for(const a of document.querySelectorAll('#chips a')){const on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);if(on&&innerWidth<=900)a.parentNode.scrollTo({left:a.offsetLeft-20,behavior:'smooth'})}},{rootMargin:'-35% 0px -60% 0px'});document.querySelectorAll('.mcat').forEach(m=>chipObs.observe(m))}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));renderMenu();$('carta').scrollIntoView({block:'start',behavior:RM?'auto':'smooth'})});
+$('menu').addEventListener('click',e=>{const z=e.target.dataset.zoom;if(!z)return;G.one=[[z.startsWith('f2-')?z+'-full':z,raw(e.target.alt)]];openLB('one',0)});
+
+/* I18N */
+const T={
+es:{ask:'Consultar',wnote:'Precio por botella.',mailsub:'Reserva · Patagonia Gastrobar',refs:{up:'Arriba · Bar',down:'Abajo · Restaurante',out:'Terraza',any:'Sin preferencia'},
+ e_name:'Escribe tu nombre.',e_tel:'Necesitamos un teléfono para confirmar.',e_mail:'Revisa el email.',e_date:'Elige una fecha a partir de hoy.',e_time:'Elige una hora.',copied:'Copiado',
+ sum:(d)=>`Hola, me gustaría reservar en Patagonia Gastrobar Centro.\nNombre: ${d.n}\nTeléfono: ${d.t}\n${d.m?'Email: '+d.m+'\n':''}Personas: ${d.g}\nFecha: ${d.d}\nHora: ${d.h}\nPreferencia: ${d.r}\n${d.x?'Mensaje: '+d.x+'\n':''}Código de pase: ${d.c}`},
+en:{n_story:'Our story',n_spaces:'The spaces',n_fire:'Experience',n_menu:'Menu',n_visit:'Location',n_res:'Book',cta_res:'Book a table',h_loc:'SAN SEBASTIÁN · SPAIN',h_1:'The spirit of Patagonia.',h_2:'The soul of gastronomy.',h_sub:'An Argentine-inspired culinary experience in the heart of San Sebastián.',h_cta1:'Explore our menu',h_cta2:'Discover our story',
+ s_kick:'Our story',s_h:'From the land of the Andes to the heart of Donostia.',s_p1:'Some places stay with you forever. The endless horizons of Patagonia, the warmth of an open fire, the aroma of the grill and the simple pleasure of sharing a table. At Patagonia Gastrobar, that spirit finds a home in the centre of San Sebastián.',s_p2:'Gisela and Mario have brought the culinary inspiration of Patagonia to Donostia, joining Argentine food traditions with the culture of Basque hospitality.',
+ f_kick:'The spaces',f_h:'Two floors. Two refuges.',f_p:'Upstairs, at street level, the bar: counter, pintxos and coffee from the morning. Down the stairs, the restaurant among stone walls. And outside, the terrace. Tap a floor to explore it.',f_street:'Hondarribia Street',f_up_t:'Upstairs · Bar',f_down_t:'Downstairs · Restaurant',f_terr_t:'Terrace',b_up:'Upstairs',b_down:'Down­stairs',b_out:'Outside',b_kit:'Kitchen',
+ up_p:'At street level, coming in from Hondarribia: a wooden bar, kitchen pintxos, organic coffee and pastries, high tables by the stone arches.',stairs:'Heading down the stairs…',down_p:'The dining room among stone walls: the great mural of lakes and mountains, the lit wine racks, laid tables and the Argentine grill on the menu.',mem_h:'The memory corner',mem_p:'Downstairs, a table of old photographs, keepsakes and objects from a lifetime in the kitchen.',terr_h:'The terrace and the façade',terr_p:'Red and green umbrellas, wicker chairs and the pedestrian street. The stone façade with its two entrances: bar and restaurant.',
+ fi_kick:'The kitchen',fi_h:'Fire. Tradition. Flavour.',fi_p:'The passion of Argentine grilling, where good produce, fire and the pleasure of sharing come together.',kit_h:'More from our kitchen',kit_p:'Dishes just as they leave the kitchen.',
+ m_kick:'The menu',m_h:'Pintxos upstairs, a proper meal downstairs.',m_p:'Two menus, one for each floor. Prices in euros, VAT included. Dishes are shown with their original Spanish names.',t_bar:'Bar · upstairs',t_rest:'Restaurant · downstairs',t_wine:'Wines',ask:'Ask us',wnote:'Price per bottle.',
+ r_kick:'Reservations',r_h:'Plan your expedition.',r_p:'Every journey through Patagonia starts with a pass. Fill in yours, choose your refuge — the bar upstairs, the dining room downstairs or the terrace — and send it to us.',tr1:'1 · Party',tr2:'2 · Date',tr3:'3 · Refuge',tr4:'4 · Summit',r_name:'Name',r_tel:'Phone',r_mail:'Email',r_guests:'Expedition members',r_date:'Date',r_time:'Time',r_ref:'Choose your refuge',ref_up:'Base camp · Upstairs',ref_up_s:'The bar counter, at street level',ref_down:'The refuge · Downstairs',ref_down_s:'The stone dining room',ref_out:'Open air · Terrace',ref_out_s:'Weather and availability permitting',ref_any:'Wherever the wind takes us',ref_any_s:'No preference',r_msg:'Message (optional)',r_submit:'Issue my pass',
+ d_h:'Pass issued. One last stretch.',d_p:'Send us your pass by email or give us a call. Your booking is only confirmed once the restaurant replies.',d_mail:'Send by email',d_call:'Call · 943 430 722',d_copy:'Copy text',r_alt:'Rather talk? Call us on +34 943 430 722 or write to patagoniacofbak@gmail.com.',
+ p_title:'EXPEDITION PASS',p_name:'Traveller',p_guests:'Party',p_date:'Date',p_time:'Time',p_ref:'Refuge',
+ rv_kick:'Reviews',rv_h:'Experiences worth sharing.',rv_p:'Real reviews from our guests live on Google. Read them there, unfiltered.',rv_btn:'Read our Google reviews',
+ v_kick:'Visit us',v_h:'Find your way to Patagonia.',v_addr:'Address',v_tel:'Phone',v_hours:'Opening hours',v_hours_tbd:'To be confirmed. Call us to check.',v_dir:'Get directions',
+ ft_tag:'The spirit of Patagonia. The soul of gastronomy.',ft_nav:'Explore',ft_con:'Contact',ft_legal:'Privacy policy · Cookie policy (texts pending)',
+ mailsub:'Booking · Patagonia Gastrobar',refs:{up:'Upstairs · Bar',down:'Downstairs · Restaurant',out:'Terrace',any:'No preference'},
+ e_name:'Please add your name.',e_tel:'We need a phone number to confirm.',e_mail:'Please check the email.',e_date:'Choose a date from today on.',e_time:'Choose a time.',copied:'Copied',
+ sum:(d)=>`Hello, I would like to book a table at Patagonia Gastrobar Centro.\nName: ${d.n}\nPhone: ${d.t}\n${d.m?'Email: '+d.m+'\n':''}Guests: ${d.g}\nDate: ${d.d}\nTime: ${d.h}\nPreference: ${d.r}\n${d.x?'Message: '+d.x+'\n':''}Pass code: ${d.c}`},
+eu:{n_story:'Gure historia',n_spaces:'Guneak',n_fire:'Esperientzia',n_menu:'Karta',n_visit:'Kokapena',n_res:'Erreserbatu',cta_res:'Mahaia erreserbatu',h_loc:'DONOSTIA · ESPAINIA',h_1:'Patagoniaren izpiritua.',h_2:'Gastronomiaren arima.',h_sub:'Argentinan inspiratutako esperientzia gastronomikoa, Donostiaren bihotzean.',h_cta1:'Ikusi karta',h_cta2:'Ezagutu gure historia',
+ s_kick:'Gure historia',s_h:'Andeetako lurraldetik Donostiaren bihotzera.',s_p1:'Badira betiko zurekin geratzen diren lekuak. Patagoniako zeru-muga amaigabeak, su irekiaren beroa, parrillaren usaina eta mahaia partekatzearen plazer xumea. Patagonia Gastrobarren, izpiritu horrek etxea aurkitu du Donostiako erdigunean.',s_p2:'Gisela eta Mariok Patagoniako inspirazio gastronomikoa ekarri dute Donostiara, Argentinako sukaldaritza-tradizioa euskal abegikortasunarekin uztartuz.',
+ f_kick:'Guneak',f_h:'Bi solairu. Bi aterpe.',f_p:'Goian, kale mailan, taberna: barra, pintxoak eta kafea goizetik. Eskailerak jaitsita, jatetxea harrizko hormen artean. Eta kanpoan, terraza. Sakatu solairu bat ezagutzeko.',f_street:'Hondarribia kalea',f_up_t:'Goian · Taberna',f_down_t:'Behean · Jatetxea',f_terr_t:'Terraza',b_up:'Goian',b_down:'Behean',b_out:'Kanpoan',b_kit:'Sukaldea',
+ up_p:'Kale mailan, Hondarribia kaletik sartuta: egurrezko barra, sukaldeko pintxoak, kafe organikoa eta gozokiak, mahai altuak harrizko arkuen ondoan.',stairs:'Eskailerak jaisten…',down_p:'Harrizko hormen arteko jangela: laku eta mendien murala, ardo-apal argiztatuak, mahai jantziak eta Argentinako parrilla kartan.',mem_h:'Oroimenaren txokoa',mem_p:'Beheko solairuan, argazki zaharren, oroigarrien eta sukaldean emandako bizitza oso baten objektuen mahaia.',terr_h:'Terraza eta fatxada',terr_p:'Itzalkin gorri eta berdeak, zumezko aulkiak eta oinezkoen kalea. Harrizko fatxada bere bi sarrerekin: taberna eta jatetxea.',
+ fi_kick:'Sukaldea',fi_h:'Sua. Tradizioa. Zaporea.',fi_p:'Argentinako parrillaren grina, non produktua, sua eta partekatzeko plazerra elkartzen diren.',kit_h:'Gure sukaldetik gehiago',kit_p:'Platerak, sukaldetik ateratzen diren bezala.',
+ m_kick:'Karta',m_h:'Pintxoak goian, otordua behean.',m_p:'Bi karta, solairu bakoitzeko bat. Prezioak eurotan, BEZa barne. Platerak jatorrizko gaztelaniazko izenarekin.',t_bar:'Taberna · goian',t_rest:'Jatetxea · behean',t_wine:'Ardoak',ask:'Galdetu',wnote:'Botilaren prezioa.',
+ r_kick:'Erreserbak',r_h:'Prestatu zure espedizioa.',r_p:'Patagoniako bidaia orok pase batekin hasten da. Bete zurea, aukeratu zure aterpea —goiko barra, beheko jangela edo terraza— eta bidali iezaguzu.',tr1:'1 · Taldea',tr2:'2 · Data',tr3:'3 · Aterpea',tr4:'4 · Gailurra',r_name:'Izena',r_tel:'Telefonoa',r_mail:'Posta elektronikoa',r_guests:'Espedizioko kideak',r_date:'Data',r_time:'Ordua',r_ref:'Aukeratu zure aterpea',ref_up:'Oinarrizko kanpalekua · Goian',ref_up_s:'Tabernako barra, kale mailan',ref_down:'Aterpea · Behean',ref_down_s:'Jatetxeko harrizko jangela',ref_out:'Kanpoan · Terraza',ref_out_s:'Eguraldiaren eta lekuaren arabera',ref_any:'Haizeak eramaten gaituen lekura',ref_any_s:'Lehentasunik gabe',r_msg:'Mezua (aukerakoa)',r_submit:'Atera nire pasea',
+ d_h:'Pasea prest. Azken tartea falta da.',d_p:'Bidali pasea posta elektronikoz edo deitu. Erreserba jatetxeak erantzuten dizunean bakarrik geratzen da baieztatuta.',d_mail:'Bidali posta bidez',d_call:'Deitu · 943 430 722',d_copy:'Kopiatu testua',r_alt:'Nahiago duzu hitz egin? Deitu +34 943 430 722 zenbakira edo idatzi patagoniacofbak@gmail.com helbidera.',
+ p_title:'ESPEDIZIO-PASEA',p_name:'Bidaiaria',p_guests:'Taldea',p_date:'Data',p_time:'Ordua',p_ref:'Aterpea',
+ rv_kick:'Iritziak',rv_h:'Partekatzea merezi duten esperientziak.',rv_p:'Gure bezeroen benetako iritziak Googlen daude. Irakurri han, iragazkirik gabe.',rv_btn:'Irakurri gure iritziak Googlen',
+ v_kick:'Bisita gaitzazu',v_h:'Aurkitu Patagoniarako bidea.',v_addr:'Helbidea',v_tel:'Telefonoa',v_hours:'Ordutegia',v_hours_tbd:'Berresteke. Deitu galdetzeko.',v_dir:'Nola iritsi',
+ ft_tag:'Patagoniaren izpiritua. Gastronomiaren arima.',ft_nav:'Nabigatu',ft_con:'Harremana',ft_legal:'Pribatutasun-politika · Cookie-politika (testuak zain)',
+ mailsub:'Erreserba · Patagonia Gastrobar',refs:{up:'Goian · Taberna',down:'Behean · Jatetxea',out:'Terraza',any:'Lehentasunik gabe'},
+ e_name:'Idatzi zure izena.',e_tel:'Telefono bat behar dugu baieztatzeko.',e_mail:'Egiaztatu helbidea.',e_date:'Aukeratu gaurtik aurrerako data.',e_time:'Aukeratu ordu bat.',copied:'Kopiatuta',
+ sum:(d)=>`Kaixo, mahai bat erreserbatu nahiko nuke Patagonia Gastrobar Centron.\nIzena: ${d.n}\nTelefonoa: ${d.t}\n${d.m?'Posta: '+d.m+'\n':''}Pertsonak: ${d.g}\nData: ${d.d}\nOrdua: ${d.h}\nLehentasuna: ${d.r}\n${d.x?'Mezua: '+d.x+'\n':''}Pase-kodea: ${d.c}`}};
+
+const X={
+es:{s_kick:'Nuestra historia',s_h:'De la tierra de los Andes al corazón de Donostia.',s_p1:'Hay lugares que se quedan contigo para siempre. Los horizontes infinitos de Patagonia, el calor de un fuego abierto, el aroma de la parrilla y el placer sencillo de compartir mesa. En Patagonia Gastrobar, ese espíritu encuentra su casa en el centro de San Sebastián.',s_p2:'Gisela y Mario han traído la inspiración gastronómica de Patagonia a Donostia, uniendo la tradición culinaria argentina con la cultura de la hospitalidad vasca.',mem_h:'El rincón de la memoria',mem_p:'En la planta de abajo, una mesa de fotografías antiguas, recuerdos y objetos de toda una vida en la cocina.',up_p:'A pie de calle, entrando por Hondarribia: barra de madera, pintxos de cocina, café orgánico y bollería, mesas altas junto a los arcos de piedra.',down_p:'El comedor entre muros de piedra: el gran mural de lagos y montañas, la bodega iluminada, mesas vestidas y la parrilla argentina en la carta.',terr_h:'La terraza y la fachada',terr_p:'Sombrillas rojas y verdes, sillas de mimbre y la calle peatonal. La fachada de piedra con sus dos entradas: bar y restaurante.',stairs:'Bajando la escalera…',
+ hint:'Desliza para descender',i2_k:'Desciende',i2_h:'De las cumbres de los Andes a una mesa en Donostia.',b_up:'Planta calle',b_down:'Planta −1',b_out:'Fuera',f_up_t:'Planta 0 · Bar',f_down_t:'Planta −1 · Restaurante',stamp:'EMITIDO',vis:'VER',
+ t_lab_hist:'Nuestra historia',t_lab_out:'Terraza',t_lab_kit:'La cocina',t_k_mem:'Memoria',t_k_m1:'Planta −1',t_own_h:'Gisela y Mario',t_route_h:'De Patagonia a Donostia',t_route_p:'Del sur de Argentina a la costa vasca: la misma pasión por la mesa compartida, ahora en Hondarribia Kalea, 23.',t_ongi_p:'Junto a esta columna, la escalera que baja al restaurante.',t_tree_p:'Al pie de la escalera empieza la planta −1: el restaurante.',t_book_down:'Reservar en la planta −1',
+ ab_menu:'Carta',ab_spaces:'Espacios',ab_res:'Reservar',ab_call:'Llamar',q_hours:'Por confirmar · llámanos',fam_cap:'Recuerdos de familia',w_esp:'Restaurante · Especialidades',w_pes:'Restaurante · Pescado',w_ent:'Restaurante · Entrantes',w_pos:'Restaurante · Postres',tg_up1:'Pintxos de cocina',tg_up2:'Café y bollería',tg_up3:'Mesas altas',tg_dn1:'Parrilla argentina',tg_dn2:'Bodega',tg_dn3:'Comedor de piedra',see_barmenu:'Carta del bar',see_restmenu:'Carta del restaurante',see_full:'Ver la carta completa',terr_h:'La terraza',f_kick:'Los espacios',f_h:'Dos plantas. Dos refugios.'},
+en:{s_kick:'Our story',s_h:'From the land of the Andes to the heart of Donostia.',mem_h:'The memory corner',stairs:'Heading down the stairs…',
+ hint:'Scroll to descend',i2_k:'Descend',i2_h:'From the peaks of the Andes to a table in Donostia.',b_up:'Street level',b_down:'Floor −1',b_out:'Outside',f_up_t:'Floor 0 · Bar',f_down_t:'Floor −1 · Restaurant',stamp:'ISSUED',vis:'VIEW',
+ t_lab_hist:'Our story',t_lab_out:'Terrace',t_lab_kit:'The kitchen',t_k_mem:'Memory',t_k_m1:'Floor −1',t_own_h:'Gisela and Mario',t_route_h:'From Patagonia to Donostia',t_route_p:'From southern Argentina to the Basque coast: the same passion for a shared table, now at Hondarribia Kalea, 23.',t_ongi_p:'Beside this column, the stairs lead down to the restaurant.',t_tree_p:'At the foot of the stairs begins floor −1: the restaurant.',t_book_down:'Book on floor −1',
+ ab_menu:'Menu',ab_spaces:'Spaces',ab_res:'Book',ab_call:'Call',q_hours:'To be confirmed · call us',fam_cap:'Family memories',w_esp:'Restaurant · Specialities',w_pes:'Restaurant · Fish',w_ent:'Restaurant · Starters',w_pos:'Restaurant · Desserts',tg_up1:'Kitchen pintxos',tg_up2:'Coffee and pastries',tg_up3:'High tables',tg_dn1:'Argentine grill',tg_dn2:'Wine cellar',tg_dn3:'Stone dining room',see_barmenu:'Bar menu',see_restmenu:'Restaurant menu',see_full:'See the full menu',terr_h:'The terrace'},
+eu:{s_kick:'Gure historia',s_h:'Andeetako lurraldetik Donostiaren bihotzera.',mem_h:'Oroimenaren txokoa',stairs:'Eskailerak jaisten…',
+ hint:'Irristatu jaisteko',i2_k:'Jaitsi',i2_h:'Andeetako gailurretatik Donostiako mahai batera.',b_up:'Kale maila',b_down:'−1 solairua',b_out:'Kanpoan',f_up_t:'0 solairua · Taberna',f_down_t:'−1 solairua · Jatetxea',stamp:'EMANDA',vis:'IKUSI',
+ t_lab_hist:'Gure historia',t_lab_out:'Terraza',t_lab_kit:'Sukaldea',t_k_mem:'Oroimena',t_k_m1:'−1 solairua',t_own_h:'Gisela eta Mario',t_route_h:'Patagoniatik Donostiara',t_route_p:'Argentina hegoaldetik euskal kostaldera: mahai partekatuaren grina bera, orain Hondarribia kaleko 23an.',t_ongi_p:'Zutabe honen ondoan, jatetxera jaisten den eskailera.',t_tree_p:'Eskailera oinean hasten da −1 solairua: jatetxea.',t_book_down:'Erreserbatu −1 solairuan',
+ ab_menu:'Karta',ab_spaces:'Guneak',ab_res:'Erreserbatu',ab_call:'Deitu',q_hours:'Berresteke · deitu',fam_cap:'Familiaren oroitzapenak',w_esp:'Jatetxea · Espezialitateak',w_pes:'Jatetxea · Arraina',w_ent:'Jatetxea · Sarrerak',w_pos:'Jatetxea · Postreak',tg_up1:'Sukaldeko pintxoak',tg_up2:'Kafea eta gozokiak',tg_up3:'Mahai altuak',tg_dn1:'Argentinako parrilla',tg_dn2:'Upategia',tg_dn3:'Harrizko jangela',see_barmenu:'Tabernako karta',see_restmenu:'Jatetxeko karta',see_full:'Ikusi karta osoa',terr_h:'Terraza'}};
+for(const l in X)Object.assign(T[l],X[l]);
+T.fr={n_story:'Notre histoire',n_spaces:'Les espaces',n_fire:'Expérience',n_menu:'Carte',n_visit:'Accès',n_res:'Réserver',cta_res:'Réserver une table',
+h_loc:'SAINT-SÉBASTIEN · ESPAGNE',h_1:'L’esprit de la Patagonie.',h_2:'L’âme de la gastronomie.',h_sub:'Une expérience culinaire d’inspiration argentine au cœur de Saint-Sébastien.',h_cta1:'Voir la carte',hint:'Faites défiler pour descendre',fam_cap:'Souvenirs de famille',q_hours:'À confirmer · appelez-nous',
+s_kick:'Notre histoire',s_h:'De la terre des Andes au cœur de Donostia.',s_p1:'Certains lieux restent avec vous pour toujours. Les horizons infinis de la Patagonie, la chaleur d’un feu ouvert, l’arôme de la parrilla et le simple plaisir de partager une table. À Patagonia Gastrobar, cet esprit a trouvé sa maison au centre de Saint-Sébastien.',s_p2:'Gisela et Mario ont apporté l’inspiration gastronomique de la Patagonie à Donostia, en unissant la tradition culinaire argentine et la culture de l’hospitalité basque.',mem_h:'Le coin de la mémoire',
+f_kick:'Les espaces',f_h:'Deux étages. Deux refuges.',b_up:'Rez-de-chaussée',b_down:'Étage −1',b_out:'Dehors',f_up_t:'Étage 0 · Bar',f_down_t:'Étage −1 · Restaurant',
+up_p:'De plain-pied, en entrant par Hondarribia : comptoir en bois, pintxos de cuisine, café bio et viennoiseries, tables hautes près des arches de pierre.',tg_up1:'Pintxos de cuisine',tg_up2:'Café et viennoiseries',tg_up3:'Tables hautes',see_barmenu:'Carte du bar',stairs:'En descendant l’escalier…',
+down_p:'La salle entre murs de pierre : la grande fresque de lacs et de montagnes, la cave éclairée, les tables dressées et la parrilla argentine à la carte.',tg_dn1:'Parrilla argentine',tg_dn2:'Cave à vins',tg_dn3:'Salle en pierre',t_book_down:'Réserver à l’étage −1',see_restmenu:'Carte du restaurant',
+terr_h:'La terrasse',terr_p:'Parasols rouges et verts, chaises en rotin et la rue piétonne. La façade de pierre et ses deux entrées : bar et restaurant.',
+fi_kick:'La cuisine',fi_h:'Feu. Tradition. Saveur.',fi_p:'La passion de la parrilla argentine, où le produit, le feu et le plaisir de partager se rencontrent.',see_full:'Voir toute la carte',
+m_kick:'La carte',m_h:'Grignoter en haut, s’attabler en bas.',m_p:'Deux cartes, une par étage. Prix en euros, TVA comprise. Les plats gardent leur nom espagnol d’origine.',t_bar:'Bar · en haut',t_rest:'Restaurant · en bas',t_wine:'Vins',ask:'Nous consulter',wnote:'Prix à la bouteille.',
+r_kick:'Réservations',r_h:'Préparez votre expédition.',r_p:'Tout voyage en Patagonie commence par un laissez-passer. Remplissez le vôtre, choisissez votre refuge — le bar en haut, la salle en bas ou la terrasse — et envoyez-le-nous.',tr1:'1 · Expédition',tr2:'2 · Date',tr3:'3 · Refuge',tr4:'4 · Sommet',r_name:'Nom',r_tel:'Téléphone',r_mail:'E-mail',r_guests:'Membres de l’expédition',r_date:'Date',r_time:'Heure',r_ref:'Choisissez votre refuge',ref_up:'Camp de base · En haut',ref_up_s:'Le comptoir du bar, de plain-pied',ref_down:'Le refuge · En bas',ref_down_s:'La salle en pierre du restaurant',ref_out:'En plein air · Terrasse',ref_out_s:'Selon la météo et la disponibilité',ref_any:'Là où le vent nous mène',ref_any_s:'Sans préférence',r_msg:'Message (facultatif)',r_submit:'Émettre mon laissez-passer',
+d_h:'Laissez-passer émis. Dernière étape.',d_p:'Envoyez-nous votre laissez-passer par e-mail ou appelez-nous. La réservation n’est confirmée que lorsque le restaurant vous répond.',d_mail:'Envoyer par e-mail',d_call:'Appeler · 943 430 722',d_copy:'Copier le texte',r_alt:'Vous préférez parler ? Appelez le +34 943 430 722 ou écrivez à patagoniacofbak@gmail.com.',
+p_title:'LAISSEZ-PASSER',p_name:'Voyageur',p_guests:'Groupe',p_date:'Date',p_time:'Heure',p_ref:'Refuge',stamp:'ÉMIS',
+rv_kick:'Avis',rv_h:'Des expériences à partager.',rv_p:'Les vrais avis de nos clients sont sur Google. Lisez-les là-bas, sans filtre.',rv_btn:'Lire nos avis Google',
+v_kick:'Nous trouver',v_h:'Trouvez le chemin de la Patagonie.',v_addr:'Adresse',v_tel:'Téléphone',v_hours:'Horaires',v_hours_tbd:'À confirmer. Appelez-nous pour les connaître.',v_dir:'Itinéraire',
+ft_tag:'L’esprit de la Patagonie. L’âme de la gastronomie.',ft_nav:'Naviguer',ft_con:'Contact',ft_legal:'Politique de confidentialité · Politique de cookies (textes à venir)',
+ab_menu:'Carte',ab_spaces:'Espaces',ab_res:'Réserver',ab_call:'Appeler',t_lab_out:'Terrasse',t_lab_kit:'La cuisine',w_esp:'Restaurant · Spécialités',w_pes:'Restaurant · Poisson',w_ent:'Restaurant · Entrées',w_pos:'Restaurant · Desserts',
+mailsub:'Réservation · Patagonia Gastrobar',refs:{up:'En haut · Bar',down:'En bas · Restaurant',out:'Terrasse',any:'Sans préférence'},
+e_name:'Indiquez votre nom.',e_tel:'Il nous faut un téléphone pour confirmer.',e_mail:'Vérifiez l’e-mail.',e_date:'Choisissez une date à partir d’aujourd’hui.',e_time:'Choisissez une heure.',copied:'Copié',
+sum:(d)=>`Bonjour, je souhaiterais réserver chez Patagonia Gastrobar Centro.\nNom : ${d.n}\nTéléphone : ${d.t}\n${d.m?'E-mail : '+d.m+'\n':''}Personnes : ${d.g}\nDate : ${d.d}\nHeure : ${d.h}\nPréférence : ${d.r}\n${d.x?'Message : '+d.x+'\n':''}Code : ${d.c}`};
+CAT.fr={'Pintxos cocina':'Pintxos de cuisine','Raciones':'Assiettes à partager','Bocatas':'Sandwichs','Pastas caseras':'Pâtes maison','Pizzas caseras':'Pizzas maison','Entrantes':'Entrées','Ensaladas':'Salades','Menú infantil':'Menu enfant','Pescado':'Poisson','Especialidades':'Spécialités','Postres':'Desserts','Vinos tintos':'Vins rouges','Vinos blancos':'Vins blancs','Vino rosado':'Vin rosé'};
+const FRC={'Al pie de la escalera':'Au pied de l’escalier','Arcos de piedra y mesas altas':'Arches de pierre et tables hautes','Café orgánico y bollería':'Café bio et viennoiseries','De nuestra cocina':'De notre cuisine','El comedor y su mural':'La salle et sa fresque','Entrada de Patagonia Gastrobar':'Entrée de Patagonia Gastrobar','Entrada del bar':'Entrée du bar','Fotografías de otra época':'Photographies d’une autre époque','Junto a la bodega':'Près de la cave','Junto al ventanal':'Près de la baie vitrée','La barra':'Le comptoir','La barra de los espejos':'Le comptoir aux miroirs','La bodega iluminada':'La cave éclairée','La mesa de la memoria':'La table de la mémoire','La terraza':'La terrasse','Mesa bajo el mural':'Table sous la fresque','Ongi etorri, junto a la escalera':'Ongi etorri, près de l’escalier','Recuerdos de familia y oficio':'Souvenirs de famille et de métier','Vinos a la vista':'Vins en vitrine','Provolone gratinado':'Provolone gratiné','Tarta de queso':'Gâteau au fromage','Parrillada de verduras':'Parrillada de légumes'};
+G.fam.forEach(p=>p[1].fr='Souvenirs de famille');
+for(const g in G)for(const p of G[g])if(p[1]&&!p[1].fr)p[1].fr=FRC[p[1].es]||p[1].es;
+for(const d of MESA)if(!d[1].fr)d[1].fr=FRC[d[1].es]||d[1].es;
+
+const ES={};document.querySelectorAll('[data-i]').forEach(e=>{ES[e.dataset.i]??=e.textContent});
+for(const k in ES)T.es[k]??=ES[k];
+function setLang(l){L=l;document.documentElement.lang=l;document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;e.textContent=T[l][k]??ES[k]});
+ document.querySelectorAll('#langMenu button').forEach(b=>b.setAttribute('aria-checked',b.dataset.l===l));$('langCode').textContent=l.toUpperCase();buildMesa();renderBentos();renderMenu();updPass();tick();try{localStorage.setItem('ptg-lang',l)}catch(e){}}
+const ls=$('langsel'),lbtn=$('langBtn');
+const lsClose=()=>{ls.classList.remove('open');lbtn.setAttribute('aria-expanded',false)};
+lbtn.onclick=e=>{e.stopPropagation();const o=ls.classList.toggle('open');lbtn.setAttribute('aria-expanded',o);if(o)$('langMenu').querySelector('[aria-checked=true]').focus()};
+$('langMenu').querySelectorAll('button').forEach(b=>b.onclick=()=>{setLang(b.dataset.l);lsClose();lbtn.focus()});
+document.addEventListener('click',e=>{if(!ls.contains(e.target))lsClose()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ls.classList.contains('open')){lsClose();lbtn.focus()}});
+
+/* NAV */
+const nav=$('nav'),links=$('links'),bur=$('burger'),appbar=$('appbar');
+bur.onclick=()=>{const o=links.classList.toggle('open');bur.setAttribute('aria-expanded',o)};
+links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');bur.setAttribute('aria-expanded',false)}});
+
+/* INTRO MASK */
+const svg=$('maskSvg'),mt=$('mt'),mto=$('mto'),mg1=$('mg1'),mg2=$('mg2');let O={x:0,y:0};
+function layoutMask(){const W=innerWidth,H=innerHeight;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ let fs=Math.min(W*.2,H*.3);for(const t of [mt,mto]){t.setAttribute('font-size',fs);t.setAttribute('x',W/2);t.setAttribute('y',H/2)}
+ const len=mt.getComputedTextLength()||W*.9;fs=fs*Math.min(1,(W*.9)/len);for(const t of [mt,mto]){t.setAttribute('font-size',fs);t.setAttribute('y',H/2+fs*.34)}
+ try{const r=mt.getExtentOfChar(2);O={x:r.x+r.width/2,y:r.y+r.height*.62}}catch(e){O={x:W/2,y:H/2}}}
+
+/* FOG — one pre-rendered puff, drawn only while the intro is on screen */
+const fog=$('fog'),fx=fog.getContext('2d');let puffs=[],fogOn=false,fogRun=false;
+const puff=document.createElement('canvas');puff.width=puff.height=128;{const c=puff.getContext('2d'),g=c.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(240,236,226,1)');g.addColorStop(1,'rgba(240,236,226,0)');c.fillStyle=g;c.fillRect(0,0,128,128)}
+function fogSize(){fog.width=Math.round(fog.offsetWidth/3);fog.height=Math.round(fog.offsetHeight/3);puffs=Array.from({length:12},()=>({x:Math.random()*fog.width,y:fog.height*(.45+Math.random()*.25),r:fog.width*(.18+Math.random()*.22),v:.04+Math.random()*.12,a:.1+Math.random()*.14}))}
+function fogDraw(){if(!fogOn||RM){fogRun=false;return}fx.clearRect(0,0,fog.width,fog.height);for(const p of puffs){p.x+=p.v;if(p.x-p.r>fog.width)p.x=-p.r;fx.globalAlpha=p.a;fx.drawImage(puff,p.x-p.r,p.y-p.r,p.r*2,p.r*2)}requestAnimationFrame(fogDraw)}
+const startFog=()=>{if(!fogRun&&!RM){fogRun=true;requestAnimationFrame(fogDraw)}};
+const fogRO=new ResizeObserver(fogSize);fogRO.observe(fog);
+
+/* EMBERS */
+const cv=$('embers'),ex=cv.getContext('2d');let P=[],run=false;
+const emRO=new ResizeObserver(()=>{cv.width=Math.min(cv.offsetWidth,1400);cv.height=Math.round(cv.offsetHeight*cv.width/Math.max(1,cv.offsetWidth))});emRO.observe(cv);
+function embers(){if(!run)return;ex.clearRect(0,0,cv.width,cv.height);if(P.length<60)P.push({x:Math.random()*cv.width,y:cv.height+10,v:.5+Math.random()*1.3,r:.8+Math.random()*2.2,a:1,s:Math.random()*6});
+ for(const p of P){p.y-=p.v;p.x+=Math.sin((p.y+p.s*100)/60)*.6;p.a-=.0022;ex.fillStyle=`rgba(255,${140+p.s*14|0},70,${Math.max(p.a,0)*.85})`;ex.beginPath();ex.arc(p.x,p.y,p.r,0,7);ex.fill()}
+ P=P.filter(p=>p.a>0&&p.y>-10);requestAnimationFrame(embers)}
+if(!RM)new IntersectionObserver(es=>{run=es[0].isIntersecting;if(run)embers()}).observe(cv);
+
+/* SCROLL ENGINE */
+const intro=$('intro'),bgImg=$('bgImg'),fgImg=$('fgImg'),cam=$('cam'),ov=$('ov'),chap1=$('chap1'),hint=$('hint'),toploc=$('toploc');
+const marq=$('marq'),routeP=$('routeP'),RL=routeP.getTotalLength();routeP.style.strokeDasharray=RL;routeP.style.strokeDashoffset=RL;let lastY=0,ptx=0,pty=0,tpx=0,tpy=0;
+let CW=0,CH=0,IW=0,IH=0;
+function layoutCam(){CW=cam.offsetWidth;CH=cam.offsetHeight;const nw=bgImg.naturalWidth||1067,nh=bgImg.naturalHeight||1600,k=Math.max(CW/nw,CH/nh);IW=nw*k;IH=nh*k;for(const im of [bgImg,fgImg]){im.style.width=IW+'px';im.style.height=IH+'px';im.style.left=(CW-IW)/2+'px'}}
+const prog=el=>{const r=el.getBoundingClientRect();return clamp(-r.top/Math.max(1,r.height-innerHeight))};
+const inview=el=>{const r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0};
+addEventListener('pointermove',e=>{tpx=e.clientX/innerWidth-.5;tpy=e.clientY/innerHeight-.5},{passive:true});
+function tick(){
+ const y=scrollY;
+ nav.classList.toggle('solid',y>innerHeight*.9);nav.classList.toggle('hide',y>lastY+2&&y>innerHeight*1.2&&!links.classList.contains('open'));if(y<lastY-2)nav.classList.remove('hide');lastY=y;
+ appbar.classList.toggle('on',y>intro.offsetTop+intro.offsetHeight-innerHeight*.35);
+ if(inview(intro)&&!RM){const p=prog(intro);fogOn=true;startFog();
+  const z=seg(p,0,.28),s=1+easeIn(z)*160,tf=`translate(${O.x} ${O.y}) scale(${s}) translate(${-O.x} ${-O.y})`;
+  mg1.setAttribute('transform',tf);mg2.setAttribute('transform',tf);
+  ov.style.opacity=1-seg(p,.14,.28);mg2.style.opacity=.55*(1-seg(p,.05,.16));
+  hint.style.opacity=1-seg(p,0,.05);toploc.style.opacity=1-seg(p,0,.06);
+  const pan=ease(seg(p,.28,1)),ty=-pan*(IH-CH),sc=1.18-.18*ease(z),oy=-ty+CH/2;
+  bgImg.style.transformOrigin=fgImg.style.transformOrigin=`50% ${oy}px`;
+  bgImg.style.transform=`translate3d(0,${ty}px,0) scale(${sc})`;
+  fgImg.style.transform=`translate3d(0,${ty-seg(p,.55,1)*CH*.09}px,0) scale(${sc})`;
+  svg.style.visibility=z>=1&&p>.3?'hidden':'visible';
+  const a1=seg(p,.3,.42);chap1.style.opacity=a1;chap1.style.transform=`translateY(${(1-seg(p,.3,.42))*40}px)`;chap1.style.pointerEvents=a1>.5?'auto':'none';
+  }else fogOn=false;
+ const rs=$('historia');if(inview(rs)){const r=rs.getBoundingClientRect();routeP.style.strokeDashoffset=RL*(1-clamp((innerHeight-r.top)/(r.height*.9)))}
+ driftBentos();
+ if(inview(marq)){const r=marq.getBoundingClientRect();marq.style.transform=`translateX(${-(innerHeight-r.top)*.35}px)`}
+}
+let ticking=false;addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(()=>{ticking=false;tick()})}},{passive:true});
+(function loop(){if(fogOn){ptx+=(tpx-ptx)*.06;pty+=(tpy-pty)*.06;cam.style.transform=`translate3d(${ptx*-14}px,${pty*-10}px,0)`}requestAnimationFrame(loop)})();
+let rT;addEventListener('resize',()=>{clearTimeout(rT);rT=setTimeout(()=>{layoutMask();layoutCam();tick()},120)});
+
+/* REVEALS + PASS TILT */
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(x=>ro.observe(x));
+if(matchMedia('(hover:hover)').matches&&!RM){const d=$('pass');d.addEventListener('pointermove',e=>{const r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,yy=(e.clientY-r.top)/r.height;d.style.transform=`rotateY(${(x-.5)*12}deg) rotateX(${(.5-yy)*12}deg)`;d.style.setProperty('--mx',x*100+'%');d.style.setProperty('--my',yy*100+'%')});d.addEventListener('pointerleave',()=>d.style.transform='')}
+
+/* RESERVATION */
+const dateI=$('date');const today=new Date();today.setMinutes(today.getMinutes()-today.getTimezoneOffset());dateI.min=today.toISOString().slice(0,10);
+let guests=2;const code='PTG-'+Math.random().toString(36).slice(2,6).toUpperCase();
+$('minus').onclick=()=>{guests=Math.max(1,guests-1);updPass()};$('plus').onclick=()=>{guests=Math.min(30,guests+1);updPass()};
+const fmtDate=v=>{if(!v)return '—';const d=new Date(v+'T12:00');return d.toLocaleDateString(({eu:'eu',en:'en-GB',fr:'fr-FR'})[L]||'es-ES',{weekday:'short',day:'numeric',month:'short'})};
+const refv=()=>document.querySelector('input[name=ref]:checked').value;
+function updPass(){$('guests').textContent=guests;$('pGuests').textContent=guests;$('pName').textContent=$('name').value.trim()||'—';$('pDate').textContent=fmtDate(dateI.value);$('pTime').textContent=$('time').value||'—';$('pRef').textContent=T[L].refs[refv()];$('pCode').textContent=code;
+ const issued=$('done').classList.contains('show'),steps=(($('name').value.trim()&&$('tel').value.trim())?1:0)+((dateI.value&&$('time').value)?1:0)+1;
+ if(!issued)document.querySelectorAll('.trail i').forEach((x,i)=>x.classList.toggle('on',i<steps));
+ const path=$('ptrail'),len=path.getTotalLength(),pt=path.getPointAtLength(len*Math.min(steps-1+(issued?1:0),3)/3);$('pdot').setAttribute('cx',pt.x);$('pdot').setAttribute('cy',pt.y)}
+$('form').addEventListener('input',updPass);$('form').addEventListener('change',updPass);
+$('form').addEventListener('submit',e=>{e.preventDefault();const t=T[L];let ok=true;const set=(id,m)=>{$('e-'+id).textContent=m||'';if(m)ok=false};
+ set('name',$('name').value.trim()?'':t.e_name);set('tel',/^[+\d][\d\s-]{6,}$/.test($('tel').value.trim())?'':t.e_tel);
+ const m=$('email').value.trim();set('email',!m||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)?'':t.e_mail);
+ set('date',dateI.value&&dateI.value>=dateI.min?'':t.e_date);set('time',$('time').value?'':t.e_time);
+ if(!ok){$('form').querySelector('.err:not(:empty)')?.previousElementSibling?.focus?.();return}
+ const s=t.sum({n:$('name').value.trim(),t:$('tel').value.trim(),m,g:guests,d:fmtDate(dateI.value),h:$('time').value,r:t.refs[refv()],x:$('msg').value.trim(),c:code});
+ $('summary').textContent=s;$('mailto').href=`mailto:patagoniacofbak@gmail.com?subject=${encodeURIComponent(t.mailsub+' · '+code)}&body=${encodeURIComponent(s)}`;
+ $('done').classList.add('show');document.querySelectorAll('.trail i').forEach(x=>x.classList.add('on'));$('pass').classList.add('issued');updPass();$('done').scrollIntoView({block:'nearest',behavior:RM?'auto':'smooth'})});
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('summary').textContent);$('copy').textContent=T[L].copied}catch(e){const r=document.createRange();r.selectNodeContents($('summary'));getSelection().removeAllRanges();getSelection().addRange(r)}};
+
+/* START */
+let saved='es';try{saved=localStorage.getItem('ptg-lang')||'es'}catch(e){}
+layoutCam();bgImg.decode?.().then(()=>{layoutCam();tick()}).catch(()=>{});layoutMask();setLang(['es','en','eu','fr'].includes(saved)?saved:'es');
+if(RM){$('maskSvg').style.display='none';hint.style.display='none';chap1.style.opacity=1}
+else startFog();
+document.fonts&&document.fonts.ready.then(()=>{layoutMask();tick()});
+}
+</script>
+</body>
+</html>
